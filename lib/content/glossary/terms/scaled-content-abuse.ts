@@ -130,6 +130,60 @@ export const SCALED_CONTENT_ABUSE: GlossaryTerm = {
       ]
     },
     {
+      id: "ii-kontent",
+      title: "Генеративный ИИ и правило о масштабировании",
+      tocLabel: "ИИ-контент",
+      blocks: [
+        {
+          type: "p",
+          text: "Правило о масштабировании часто воспринимают как запрет на тексты от нейросетей. Это не так. Ещё в феврале 2023 года Google опубликовал руководство об ИИ-контенте: компания оценивает качество контента, а не способ его производства. Использовать автоматизацию, в том числе генеративный ИИ, для создания контента с основной целью манипулировать ранжированием — нарушение. Использовать ИИ, чтобы помогать создавать полезный и оригинальный контент, — нет."
+        },
+        {
+          type: "p",
+          text: "Граница проходит по ценности для пользователя. Если сайт генерирует сотни статей по списку запросов и публикует их без проверки, редактуры и собственного вклада, это масштабирование ради позиций. Если редакция использует ИИ для черновиков, а затем эксперт проверяет факты, добавляет опыт, данные и примеры, результат оценивается как обычный контент."
+        },
+        {
+          type: "table",
+          caption: "Где проходит граница",
+          head: [],
+          rows: [
+            [
+              "Сценарий",
+              "Риск нарушения",
+              "Почему"
+            ],
+            [
+              "Массовая генерация статей по списку запросов без редактуры",
+              "высокий",
+              "много страниц, нет добавленной ценности"
+            ],
+            [
+              "Автоматический перевод чужих материалов",
+              "высокий",
+              "неоригинальный контент в больших объёмах"
+            ],
+            [
+              "Синонимайзинг и автоматический рерайт",
+              "высокий",
+              "Google прямо называет это примером нарушения"
+            ],
+            [
+              "ИИ для черновика, затем редактура и проверка экспертом",
+              "низкий",
+              "есть собственный вклад и контроль качества"
+            ],
+            [
+              "ИИ для описаний товаров с реальными характеристиками",
+              "зависит от реализации",
+              "важно, чтобы описания были точными и полезными"
+            ]
+          ],
+          textOnly: true,
+          note: "Оценка всегда зависит от результата: насколько страницы полезны людям, а не как они были написаны."
+        }
+      ]
+    },
+    {
       id: "vyyavlenie",
       title: "Как Google выявляет масштабированный контент",
       tocLabel: "Выявление",
@@ -244,6 +298,101 @@ export const SCALED_CONTENT_ABUSE: GlossaryTerm = {
           type: "callout",
           variant: "mistake",
           text: "Ошибка — пытаться «разбавить» масштабированные страницы перефразированием или заменой слов. Google прямо называет автоматическую замену слов синонимами примером нарушения. Нужно либо сделать страницы действительно полезными, либо убрать их."
+        }
+      ]
+    },
+    {
+      id: "sanktsii",
+      title: "Какие санкции грозят за Scaled Content Abuse",
+      tocLabel: "Санкции",
+      blocks: [
+        {
+          type: "p",
+          text: "Google выявляет спам автоматическими системами, а при необходимости специалисты принимают ручные меры. Сайты, которые нарушают правила, могут опуститься ниже в результатах поиска или вовсе исчезнуть из них."
+        },
+        {
+          type: "table",
+          caption: "Как Google реагирует на нарушение",
+          head: [],
+          rows: [
+            [
+              "Механизм",
+              "Что происходит",
+              "Как узнать"
+            ],
+            [
+              "Алгоритмическое понижение",
+              "системы понижают страницы или весь сайт",
+              "падение трафика без уведомления"
+            ],
+            [
+              "Ручные меры",
+              "специалист Google применяет санкцию",
+              "уведомление в Search Console в разделе «Меры, принятые вручную»"
+            ],
+            [
+              "Исключение из индекса",
+              "страницы или сайт перестают показываться",
+              "страницы пропадают из поиска"
+            ],
+            [
+              "Обновления основного алгоритма",
+              "малополезный контент теряет позиции",
+              "изменения после апдейта"
+            ],
+            [
+              "Повторная проверка",
+              "после исправлений можно запросить проверку",
+              "только для ручных мер"
+            ]
+          ],
+          textOnly: true,
+          note: "Для ручных мер Google предлагает исправить проблему и отправить запрос на повторную проверку через Search Console."
+        }
+      ]
+    },
+    {
+      id: "esli-postradal",
+      title: "Что делать, если сайт пострадал",
+      tocLabel: "Восстановление",
+      blocks: [
+        {
+          type: "p",
+          text: "Если после обновлений Google трафик резко упал, а на сайте много однотипных страниц, стоит проверить, не связано ли это с правилом о масштабировании."
+        },
+        {
+          type: "steps",
+          items: [
+            {
+              title: "Проверьте Search Console",
+              text: "откройте раздел «Меры, принятые вручную» и отчёт о проблемах безопасности"
+            },
+            {
+              title: "Сопоставьте даты",
+              text: "сравните падение трафика с датами обновлений основного алгоритма и спам-обновлений Google"
+            },
+            {
+              title: "Найдите проблемные разделы",
+              text: "определите группы страниц, которые потеряли больше всего показов"
+            },
+            {
+              title: "Оцените ценность",
+              text: "для каждой группы ответьте, чем эти страницы полезны пользователю по сравнению с другими результатами"
+            },
+            {
+              title: "Исправьте или удалите",
+              text: "улучшите страницы с потенциалом, объедините похожие, закройте от индексации или удалите остальные"
+            },
+            {
+              title: "Запросите проверку",
+              text: "если были ручные меры, после исправлений отправьте запрос на повторную проверку"
+            }
+          ]
+        },
+        {
+          type: "callout",
+          variant: "important",
+          text: "Восстановление после алгоритмического понижения не происходит мгновенно. Системам Google нужно время, чтобы заново оценить сайт, и обычно изменения становятся заметны после следующих обновлений."
         }
       ]
     },
@@ -600,6 +749,140 @@ export const SCALED_CONTENT_ABUSE: GlossaryTerm = {
               text: "This part of the guide helps to understand how the signals fit together. A pricing page, a blog with posts, a hosting plan or a service offering can all include repeated blocks without any violation. The policy applies when the whole set of pages breaks the rule: drafts published without review, translating other sources, republishing the same version under a new name, or a plan to increase the number of URLs with no clear reason. Learn what your own site contains, know which part of it was written by a person, and send only the pages with real value to the index. If a site receives a notice, submit a reconsideration request only after every location with the problem is fixed, and share the changes in a short report."
             }
           ]
+        },
+        {
+          title: "Alternatives to mass pages: practical tips",
+          blocks: [
+            {
+              type: "p",
+              text: "Many teams ask what to do instead of publishing thousands of similar pages. The aim is to give a reader something clearly useful in one place, and there are several ways to do it. Consider a single strong resource page instead of dozens of thin ones, a tool or calculator that answers a real need, or a report with fresh data that other sites want to cite. A guide with a complete explanation, individual examples and a clear structure can serve the same queries better than a large set of near-identical entries."
+            },
+            {
+              type: "table",
+              caption: "Что делать вместо массового выпуска страниц",
+              head: [],
+              rows: [
+                [
+                  "Idea",
+                  "What it gives the reader",
+                  "Effort"
+                ],
+                [
+                  "One complete guide instead of many variations",
+                  "full answer in one place, easy to update",
+                  "high at first, low later"
+                ],
+                [
+                  "Tool, calculator or checklist",
+                  "functionality that solves a task",
+                  "medium"
+                ],
+                [
+                  "Original research or survey",
+                  "fresh data that other sites can cite",
+                  "high"
+                ],
+                [
+                  "Hub page with links to useful materials",
+                  "a clear path to related resources",
+                  "low"
+                ],
+                [
+                  "Comparison with real tests",
+                  "verified information, not just a general summary",
+                  "medium"
+                ],
+                [
+                  "Short answers to real questions from support",
+                  "content built on actual feedback",
+                  "low"
+                ]
+              ],
+              textOnly: true
+            },
+            {
+              type: "p",
+              text: "Each option requires effort, but the benefit is stable: pages that people read, share and link to do not depend on a loophole in a spam policy. When a page is limited to one idea, display it clearly, add a form of contact or a source, and make sure it can be reached from the main structure of the site without extra steps."
+            }
+          ]
+        },
+        {
+          title: "Evaluating AI-assisted drafts before publication",
+          blocks: [
+            {
+              type: "p",
+              text: "Using a program to prepare a draft is not prohibited, but the result must be reviewed by a person who knows the subject. Check each claim, replace general phrases with specific facts, and remove anything that could mislead the reader. A short list helps an editor to decide whether a draft can be published, needs rewriting or should be dropped."
+            },
+            {
+              type: "ul",
+              items: [
+                "Does the text answer a real question better than the pages that already exist?",
+                "Can every number, name and date be verified in a reliable source?",
+                "Is there a person responsible for the final version and its updates?",
+                "Does the page include something the reader could not get from a generic summary?",
+                "Would the page still be useful if it were found without a search query?"
+              ],
+              style: "check"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "kontrol",
+      title: "Как организовать контроль качества при большом объёме материалов",
+      tocLabel: "Контроль качества",
+      blocks: [
+        {
+          type: "p",
+          text: "Если сайт публикует много материалов, правила нужно закреплять в процессе, а не надеяться на внимательность отдельных авторов. Простая схема из нескольких этапов помогает не пропускать слабые страницы и быстро возвращаться к материалам, которые устарели. Особенно важно разделять роли: тот, кто пишет, не должен быть единственным, кто проверяет результат."
+        },
+        {
+          type: "table",
+          caption: "Контрольные этапы перед публикацией и после неё",
+          head: [],
+          rows: [
+            [
+              "Этап",
+              "Что проверяют",
+              "Кто отвечает"
+            ],
+            [
+              "Постановка задачи",
+              "какой вопрос читателя закрывает страница",
+              "редактор или специалист по контенту"
+            ],
+            [
+              "Подготовка черновика",
+              "источники, факты, собственные примеры",
+              "автор"
+            ],
+            [
+              "Проверка",
+              "точность данных, уникальность вклада, отсутствие повторов",
+              "редактор и эксперт"
+            ],
+            [
+              "Публикация",
+              "заголовки, структура, ссылки, дата",
+              "редактор"
+            ],
+            [
+              "Мониторинг",
+              "показы, клики, интерес читателей",
+              "аналитик"
+            ],
+            [
+              "Обновление или удаление",
+              "актуальность и польза спустя время",
+              "владелец раздела"
+            ]
+          ],
+          textOnly: true
+        },
+        {
+          type: "p",
+          text: "После запуска раздела полезно периодически выбирать несколько страниц и проверять их заново, как это сделал бы посетитель из поиска. Если страница не помогает ответить на вопрос, её лучше объединить с другой, доработать или убрать, чем оставлять в индексе ради количества."
         }
       ]
     },
