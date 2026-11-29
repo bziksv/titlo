@@ -296,6 +296,23 @@ const TERMS = {
   "fcp": ["http-headers", "audit-sajta"],
   "lighthouse": ["audit-sajta", "http-headers"],
   "amp-stranitsy": ["http-headers", "proverka-indeksacii"],
+  "turbo-stranitsy": ["audit-sajta", "proverka-indeksacii", "http-headers"],
+  "user-agent": ["audit-sajta", "monitoring-saytov"],
+  "szhatie-gzip-brotli": ["http-headers", "audit-sajta"],
+  "dinamicheskiy-url": ["udalenie-dublikatov", "audit-sajta", "proverka-indeksacii"],
+  "ping-poiskovikov": ["proverka-indeksacii", "audit-sajta"],
+  "iframe": ["proverka-indeksacii", "proverka-meta-tegov-online", "audit-sajta"],
+  "304-not-modified": ["http-headers", "audit-sajta"],
+  "redirekt-307-308": ["http-headers", "audit-sajta"],
+  "last-modified": ["http-headers", "proverka-indeksacii"],
+  "cdn": ["http-headers", "audit-sajta", "monitoring-saytov"],
+  "sosedi-po-ip": ["zapisi-domena", "audit-sajta", "otslezhivanie-sroka-registratsii-domenov"],
+  "emd-domen": ["zapisi-domena", "otslezhivanie-sroka-registratsii-domenov", "monitoring-pozicii-sayta"],
+  "ssylochnyy-spam": ["otslezhivanie-ssylok", "audit-sajta"],
+  "linkbombing": ["otslezhivanie-ssylok", "monitoring-pozicii-sayta"],
+  "upominaniya-brenda": ["monitoring-pozicii-sayta", "otslezhivanie-ssylok", "analiz-relevantnosti"],
+  "sotsialnye-signaly": ["monitoring-pozicii-sayta", "otslezhivanie-ssylok"],
+
 };
 
 
