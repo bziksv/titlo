@@ -431,6 +431,179 @@ export const SCALED_CONTENT_ABUSE: GlossaryTerm = {
       ]
     },
     {
+      id: "english-cases",
+      title: "Типичные ситуации и как их оценивают: разбор на английском",
+      tocLabel: "Ситуации",
+      blocks: [
+        {
+          type: "p",
+          text: "Англоязычные руководства обычно разбирают правило на конкретных ситуациях. Ниже они собраны на английском вместе с короткими пояснениями, чтобы проще было сопоставлять их с первоисточниками и обсуждениями."
+        }
+      ],
+      subsections: [
+        {
+          title: "Common cases and how they are judged",
+          blocks: [
+            {
+              type: "p",
+              text: "Scaled content abuse applies to any kind of content, not only to articles. A company can break the policy with local pages for every city, product descriptions copied from a supplier, category pages filled with generated text or a glossary where every entry says the same thing with a different name. The method does not matter: the question is whether the pages exist mainly to rank, and whether they add something for the reader."
+            },
+            {
+              type: "table",
+              caption: "Типичные ситуации и оценка",
+              head: [],
+              rows: [
+                [
+                  "Situation",
+                  "Why it can be a problem",
+                  "Safer approach"
+                ],
+                [
+                  "Local pages for hundreds of cities with one template",
+                  "only the location changes, the rest is identical",
+                  "one useful page per real office or service area"
+                ],
+                [
+                  "Product descriptions copied from a supplier",
+                  "the same text appears on many websites",
+                  "add original details, photos and reviews"
+                ],
+                [
+                  "Articles written by AI from a list of keywords",
+                  "volume is the goal, nobody checks the facts",
+                  "editor reviews every draft and adds expert input"
+                ],
+                [
+                  "Scraped or republished content",
+                  "the site only repeats what other sources say",
+                  "cite sources and add analysis or a clear point of view"
+                ],
+                [
+                  "Many sites created to hide the scale",
+                  "the same content is spread across several domains",
+                  "keep one strong site with a clear purpose"
+                ],
+                [
+                  "Tag and category pages filled with generic text",
+                  "pages exist for search engines, not for visitors",
+                  "merge, or remove pages with no demand"
+                ]
+              ],
+              textOnly: true
+            },
+            {
+              type: "p",
+              text: "Doorway pages and hacked content are covered by other spam policies, but the logic is similar: the policy targets pages that do not serve visitors. This is why many teams audit all low-value areas together instead of fixing one policy at a time."
+            }
+          ]
+        },
+        {
+          title: "What usually triggers a review",
+          blocks: [
+            {
+              type: "p",
+              text: "Google does not publish a full list of signals, and nobody outside the company can say how a particular site was flagged. In practice, public discussions among site owners describe a similar pattern: a rapid increase in the number of pages, a sharp change in publishing speed, near-identical structure across hundreds of URLs, and very little engagement. A manual action is shown in Search Console, while an algorithmic drop has no notice, so owners often compare the date of the traffic decline with the dates of known updates."
+            },
+            {
+              type: "ul",
+              items: [
+                "Check how many pages were published in the last months and who approved them",
+                "Compare pages that get traffic with pages that get no impressions at all",
+                "Look for identical paragraphs, repeated headings and copied descriptions",
+                "Verify claims, prices and dates before a page goes live",
+                "Keep a written workflow for editing, review and removal of weak pages"
+              ],
+              style: "check"
+            }
+          ]
+        },
+        {
+          title: "How to fix a site step by step",
+          blocks: [
+            {
+              type: "p",
+              text: "Start with an audit of the whole site, not only the pages you suspect. Count the pages by type, mark those with original value and those without, and decide what to do with each group. The detailed plan below follows the logic Google describes: improve what can be useful, consolidate what overlaps, and remove what cannot be saved."
+            },
+            {
+              type: "steps",
+              items: [
+                {
+                  title: "Run an audit",
+                  text: "list all pages by template, topic and traffic"
+                },
+                {
+                  title: "Determine the reason",
+                  text: "find why each group exists and who it serves"
+                },
+                {
+                  title: "Consolidate duplicates",
+                  text: "merge overlapping pages and redirect old addresses to the best version"
+                },
+                {
+                  title: "Improve what remains",
+                  text: "add research, expert editing, examples and a clear author or brand profile"
+                },
+                {
+                  title: "Remove the rest",
+                  text: "delete or block pages with no value and update the sitemap"
+                },
+                {
+                  title: "Send a request",
+                  text: "if there was a manual action, explain the changes and receive a decision in Search Console"
+                }
+              ]
+            },
+            {
+              type: "p",
+              text: "After a manual action is lifted, the site should continue to follow the same rules. Algorithmic recovery may take time, because systems need to re-evaluate the site, and Google does not promise a specific date. Keep a record of what you changed, so the team can learn from the case and avoid repeating the tactics that created the problem."
+            }
+          ]
+        },
+        {
+          title: "Marketing teams, agencies and editorial rules",
+          blocks: [
+            {
+              type: "p",
+              text: "Scaled content is often a marketing decision, not a technical one. A company that wants more visibility may ask an agency to launch hundreds of pages, and the agency may deliver a long list of variation pages with the same text. Think about what the reader gets from each page: which question it answers, which problem it solves and why it is different from the page next to it. If the main answer is only a different word in the title, the strategy invites a penalty."
+            },
+            {
+              type: "p",
+              text: "Editorial rules help to keep behavior consistent across the team. Set a written standard for sources, studies and claims, define who verifies facts, and keep a log of changes. Agencies should state in the contract which tools they use, how the content is produced and who reviews it. This means that responsibility stays with the site owner, even when the work is done by someone else."
+            },
+            {
+              type: "ul",
+              items: [
+                "Ask which pages will be launched, and how each one will serve a real visitor",
+                "Tell authors to avoid keyword stuffing and filler words",
+                "Ensure that stories, videos, media and analytics support the text instead of replacing it",
+                "Separate paid placements and sales pages from editorial content",
+                "Do not move the same text between several sites in the hope of reaching more people"
+              ],
+              style: "check"
+            }
+          ]
+        },
+        {
+          title: "Does the policy cover email, social media and apps?",
+          blocks: [
+            {
+              type: "p",
+              text: "The policy covers content that appears in Google Search, so a newsletter, a social media post or an app is outside it. But web pages built from the same material are covered, whatever channel the material came from. Real contact details, an address, rights information and a clear company profile do not protect a page by themselves, yet they help visitors to judge who is behind the site and why the page exists."
+            }
+          ]
+        },
+        {
+          title: "Reading the policy signals correctly",
+          blocks: [
+            {
+              type: "p",
+              text: "This part of the guide helps to understand how the signals fit together. A pricing page, a blog with posts, a hosting plan or a service offering can all include repeated blocks without any violation. The policy applies when the whole set of pages breaks the rule: drafts published without review, translating other sources, republishing the same version under a new name, or a plan to increase the number of URLs with no clear reason. Learn what your own site contains, know which part of it was written by a person, and send only the pages with real value to the index. If a site receives a notice, submit a reconsideration request only after every location with the problem is fixed, and share the changes in a short report."
+            }
+          ]
+        }
+      ]
+    },
+    {
       id: "spros",
       title: "Что показывает Wordstat по теме Scaled Content Abuse",
       tocLabel: "Спрос",
