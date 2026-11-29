@@ -312,6 +312,13 @@ const TERMS = {
   "linkbombing": ["otslezhivanie-ssylok", "monitoring-pozicii-sayta"],
   "upominaniya-brenda": ["monitoring-pozicii-sayta", "otslezhivanie-ssylok", "analiz-relevantnosti"],
   "sotsialnye-signaly": ["monitoring-pozicii-sayta", "otslezhivanie-ssylok"],
+  "mikrokonversii": ["utm-metki", "kalkulyator-roi", "analiz-relevantnosti", "audit-sajta"],
+  "ab-test": ["utm-metki", "kalkulyator-roi", "analiz-relevantnosti", "audit-sajta"],
+  "tovarnye-fidy": ["audit-sajta", "proverka-meta-tegov-online", "analiz-relevantnosti", "proverka-indeksacii"],
+  "out-of-stock-stranitsy": ["audit-sajta", "http-headers", "proverka-indeksacii", "udalenie-dublikatov"],
+  "answer-engine-optimization": ["analiz-teksta", "analiz-relevantnosti", "proverka-meta-tegov-online", "monitoring-pozicii-sayta"],
+  "llms-txt": ["audit-sajta", "proverka-indeksacii", "analiz-teksta", "monitoring-pozicii-sayta"],
+  "tsitirovanie-v-neyrosetyakh": ["analiz-teksta", "analiz-relevantnosti", "monitoring-pozicii-sayta", "audit-sajta"],
 
 };
 
