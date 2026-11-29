@@ -473,6 +473,68 @@ export const USER_AGENT: GlossaryTerm = {
       ]
     },
     {
+      id: "primer-english",
+      title: "Как не путать директиву файла и заголовок запроса",
+      tocLabel: "Пример",
+      blocks: [
+        {
+          type: "p",
+          text: "Короткое определение ещё раз: в robots.txt User-agent — это подпись группы правил. В HTTP-запросе User-Agent — другая строка: заголовок, которым программа представляется серверу. Их часто ищут одним словом, но формат и смысл разные. Робот сначала делает GET-запрос к файлу роботов, читает свою группу и только потом обходит страницы. Браузер пользователя такой файл для отрисовки обычно не применяет."
+        },
+        {
+          type: "p",
+          text: "Ниже — короткий английский пример. Это не готовый файл «под все сайты», а иллюстрация токена в директиве и product-токенов в заголовке."
+        },
+        {
+          type: "table",
+          caption: "English example: directive versus HTTP header",
+          head: [],
+          rows: [
+            [
+              "Where",
+              "What it looks like",
+              "What it means"
+            ],
+            [
+              "robots.txt group",
+              "User-agent: Googlebot and Disallow: /node/ and Allow: /page/",
+              "rules for one crawler token, not a browser string"
+            ],
+            [
+              "HTTP request header",
+              "User-Agent: Mozilla/5.0 ... Chrome/120 ... Edg/120 (the product tokens of a web browser, including Microsoft Edge)",
+              "how the client names itself on a GET request"
+            ],
+            [
+              "Official crawler docs",
+              "tokens and hostnames such as Googlebot and www.google.com",
+              "how to recognise a real bot, not a rule inside the file"
+            ],
+            [
+              "Webmaster tools",
+              "testers in Search Console and Bing Webmaster Tools",
+              "show how the crawler reads the file"
+            ],
+            [
+              "Page content",
+              "the HTML of a page is not selected by the HTTP header of a random client",
+              "the directive only chooses which rule group applies"
+            ]
+          ],
+          textOnly: true,
+          note: "The directive uses a short crawler token. The HTTP User-Agent header often contains several product tokens, platform data and English words like Mozilla or Edge. Do not paste the whole header into robots.txt: the bot will not match that group."
+        },
+        {
+          type: "p",
+          text: "Инструменты вроде тестеров в Google Search Console и Bing Webmaster Tools показывают, как поисковый робот читает файл, а не как выглядит web-заголовок случайного клиента. Это удобный способ получить ответ на вопрос, видит ли бот запрет, не путая его с отладкой обычного HTTP-запроса."
+        },
+        {
+          type: "p",
+          text: "Для своих логов полезно держать оба слоя раздельно: какой токен указан в файле, и с каким заголовком пришёл запрос. Поддельный заголовок с www и .com ещё не доказывает, что это настоящий робот. Настоящую проверку делают по сети, а не только по тексту User-Agent."
+        }
+      ]
+    },
+    {
       id: "spros",
       title: "Что показывает Wordstat по директиве User-agent",
       tocLabel: "Спрос",
