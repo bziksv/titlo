@@ -319,6 +319,9 @@ const TERMS = {
   "answer-engine-optimization": ["analiz-teksta", "analiz-relevantnosti", "proverka-meta-tegov-online", "monitoring-pozicii-sayta"],
   "llms-txt": ["audit-sajta", "proverka-indeksacii", "analiz-teksta", "monitoring-pozicii-sayta"],
   "tsitirovanie-v-neyrosetyakh": ["analiz-teksta", "analiz-relevantnosti", "monitoring-pozicii-sayta", "audit-sajta"],
+  "mfa-sayty": ["analiz-teksta", "analiz-relevantnosti", "audit-sajta"],
+  "vypadenie-iz-indeksa": ["proverka-indeksacii", "monitoring-pozicii-sayta", "audit-sajta", "http-headers"],
+  "prosadka-pozitsiy": ["monitoring-pozicii-sayta", "proverka-indeksacii", "audit-sajta", "analiz-relevantnosti"],
 
 };
 
