@@ -438,134 +438,178 @@ export const PRERENDERING: GlossaryTerm = {
       ]
     },
     {
-      id: "spa",
-      title: "Пререндеринг для SPA на React и Vue",
-      tocLabel: "SPA",
+      id: "english-speculation",
+      title: "Browser prerendering and the Speculation Rules API",
+      tocLabel: "English",
       blocks: [
         {
           type: "p",
-          text: "В одностраничном приложении, или SPA, сервер отдаёт почти пустой HTML и один скрипт, а весь интерфейс строится в браузере. Для поискового робота и для посетителя в плохой сети это значит, что содержимое появляется только после выполнения кода. Пререндеринг решает задачу на этапе сборки: специальная программа запускает приложение в среде Node, обходит список маршрутов, ждёт отрисовки DOM и сохраняет итоговый HTML каждой страницы в отдельный файл."
-        },
+          text: "Prerendering also has a second meaning that is closer to the user than to the crawler. In Chrome, the browser can load a page that the visitor is likely to open next, run its scripts and render it in a hidden state, then show it at once when the visitor navigates. The page behaves as if it were opened in an invisible background tab, and on navigation that tab replaces the current one, which Chrome calls activation. This guide to browser prerendering explains how it works, how a site can use it and what limits apply."
+        }
+      ],
+      subsections: [
         {
-          type: "p",
-          text: "Для React, Vue и других библиотек существуют плагины и фреймворки, которые делают это автоматически: маршруты описываются в конфигурации или определяются по файловой структуре, а команда build создаёт набор готовых страниц. В браузере библиотека подключается к готовой разметке и «оживляет» её. Этот процесс называют гидратацией: она добавляет обработчики событий и состояние, не пересоздавая страницу с нуля."
-        },
-        {
-          type: "steps",
-          items: [
+          title: "How Chrome prerenders a page",
+          blocks: [
             {
-              title: "Составьте список маршрутов",
-              text: "определите страницы, которым нужна готовая разметка: каталог, статьи, карточки"
+              type: "p",
+              text: "A page can be prerendered in four ways, and all of them aim to make the next navigation quicker. Chrome may prerender a page when a person types a URL in the address bar and the browser has high confidence about the destination, when the pointer is held over a bookmark, or when a search engine asks for the results page to be prerendered. The fourth way is available to every site: the Speculation Rules API, which lets a page tell the browser which URLs to prerender. The rules can exist in the HTML or be inserted by JavaScript when the application decides it is needed."
             },
             {
-              title: "Настройте сборку",
-              text: "подключите плагин или режим статической генерации в проекте"
-            },
-            {
-              title: "Заполните head",
-              text: "для каждой страницы выведите title, описание, canonical и разметку"
-            },
-            {
-              title: "Проверьте ссылки",
-              text: "убедитесь, что в готовом HTML есть обычные ссылки на другие страницы"
-            },
-            {
-              title: "Запустите build",
-              text: "сравните результат с исходным кодом страницы без выполнения скриптов"
-            },
-            {
-              title: "Выложите файлы",
-              text: "разместите страницы на хостинге или в CDN и проверьте ответы сервера"
+              type: "p",
+              text: "If a prerendered page is activated before it has fully loaded, it moves to the foreground and continues loading, so the visitor still gets a head start. APIs that could cause intrusive behavior, such as permission prompts, are not activated in the hidden state and are delayed until the page is activated. Prerendering is only a hint: the browser may choose not to act on it because of user settings, memory usage or other heuristics, so it should be treated as a progressive enhancement."
             }
           ]
         },
         {
-          type: "p",
-          text: "Частая ошибка — пререндерить страницу с данными, которые зависят от посетителя, например с корзиной или личным кабинетом. Такие блоки нужно загружать уже в браузере, а в готовой разметке оставлять нейтральное состояние."
-        }
-      ]
-    },
-    {
-      id: "strategiya",
-      title: "Как выбрать стратегию рендеринга для бизнеса",
-      tocLabel: "Выбор стратегии",
-      blocks: [
-        {
-          type: "p",
-          text: "Выбор между пререндерингом, серверным рендерингом и клиентским приложением — это не вопрос моды, а компромисс между скоростью разработки, нагрузкой на сервер и актуальностью данных. Для разных типов сайтов подходят разные решения, и один подход на весь проект часто оказывается неудачным: каталог можно собирать заранее, а личный кабинет оставить в браузере."
+          title: "Speculation rules: lists and document rules",
+          blocks: [
+            {
+              type: "p",
+              text: "The rules are written as JSON inside a script element with the type speculationrules. A rule can contain a list of URLs, or it can use a where condition that selects links found in the document by href pattern or CSS selector. Document rules are useful for large sites because the browser handles many cases without extra code: a site can match all same-site links and exclude the ones that should never be prerendered, such as a cart action, a login page or any link marked with a class."
+            },
+            {
+              type: "p",
+              text: "A rule can also set an eagerness value, which describes when the browser should start the speculation."
+            },
+            {
+              type: "table",
+              caption: "Eagerness levels in speculation rules",
+              head: [],
+              rows: [
+                [
+                  "Eagerness",
+                  "When the speculation starts",
+                  "Typical use"
+                ],
+                [
+                  "immediate",
+                  "as soon as the rules are observed",
+                  "a short list of URLs the next page is almost sure to be"
+                ],
+                [
+                  "eager",
+                  "shortly after the user shows interest in a link, for example on a brief hover",
+                  "links that are very likely to be opened"
+                ],
+                [
+                  "moderate",
+                  "after the pointer rests on a link for about 200 milliseconds, or on pointer down",
+                  "a safe default for document rules on content sites"
+                ],
+                [
+                  "conservative",
+                  "on pointer down or touch down",
+                  "heavy pages or sites where wasted loads are costly"
+                ]
+              ],
+              textOnly: true
+            },
+            {
+              type: "p",
+              text: "The default for list rules is immediate, and the default for document rules is conservative. A lightweight static site can afford to speculate more eagerly, while a site with heavy pages and complex architecture should wait for a clearer signal of intent from the user."
+            }
+          ]
         },
         {
-          type: "table",
-          caption: "Какую стратегию выбирать для разных страниц",
-          head: [],
-          rows: [
-            [
-              "Тип страницы",
-              "Подходящая стратегия",
-              "Почему"
-            ],
-            [
-              "Статьи, справочники, документация",
-              "статический пререндеринг",
-              "содержимое меняется редко, страницу можно собрать заранее"
-            ],
-            [
-              "Лендинги и страницы услуг",
-              "пререндеринг при сборке",
-              "важна скорость и стабильная разметка для поиска"
-            ],
-            [
-              "Каталог товаров с частыми обновлениями",
-              "серверный рендеринг или обновление по расписанию",
-              "цены и наличие меняются быстро"
-            ],
-            [
-              "Личный кабинет и корзина",
-              "клиентский рендеринг",
-              "содержимое зависит от посетителя и не нужно поиску"
-            ],
-            [
-              "Страницы поиска по сайту",
-              "серверный или клиентский рендеринг",
-              "вариантов запросов слишком много для предварительной сборки"
-            ],
-            [
-              "Большой архив материалов",
-              "пререндеринг важных страниц и ленивая сборка остальных",
-              "сборка всех страниц займёт слишком много времени"
-            ]
-          ],
-          textOnly: true
+          title: "Prerender, prefetch and NoState Prefetch",
+          blocks: [
+            {
+              type: "p",
+              text: "These three terms are often mixed up. A prefetch only downloads the document, without rendering it. A full prerender downloads the page and its resources, runs the scripts and renders everything, which is why it can give an almost instant load. The older link rel=prerender hint was replaced by NoState Prefetch, which fetches the subresources of the next page but does not execute JavaScript, so it improves loading but does not match a full prerender."
+            },
+            {
+              type: "table",
+              caption: "Prefetch and prerender compared",
+              head: [],
+              rows: [
+                [
+                  "Technique",
+                  "What the browser does",
+                  "Cost for the user",
+                  "Result"
+                ],
+                [
+                  "Prefetch",
+                  "fetches the HTML document and keeps it in memory",
+                  "low",
+                  "faster response, the page is still rendered after navigation"
+                ],
+                [
+                  "NoState Prefetch",
+                  "fetches the page and the resources it needs",
+                  "low to moderate",
+                  "quicker loading, no JavaScript run in advance"
+                ],
+                [
+                  "Prerender",
+                  "loads, runs scripts and renders the page in a hidden tab",
+                  "higher memory and network use",
+                  "near-instant navigation"
+                ],
+                [
+                  "Legacy link rel=prefetch",
+                  "downloads a resource into the HTTP cache",
+                  "low",
+                  "meant for subresources, not for document navigations"
+                ],
+                [
+                  "Prerender until script",
+                  "prerenders the page until the first script is found, still an experiment",
+                  "moderate",
+                  "a step between prefetch and prerender"
+                ]
+              ],
+              textOnly: true
+            },
+            {
+              type: "p",
+              text: "Prefetch is often a good first step on the road to prerendering, because it is cheaper and carries a lower risk of side effects from scripts."
+            }
+          ]
         },
         {
-          type: "p",
-          text: "Бизнесу полезно заранее посчитать, сколько страниц нужно собирать и как часто они обновляются. Если сборка занимает слишком много времени, редкие страницы можно создавать при первом запросе и сохранять в кеше."
-        }
-      ]
-    },
-    {
-      id: "kesh",
-      title: "Кеширование и обновление готовых страниц",
-      tocLabel: "Кеш и обновление",
-      blocks: [
-        {
-          type: "p",
-          text: "Готовые страницы удобно хранить в кеше: сервер или CDN отдаёт их без вычислений, а ответ приходит быстрее. Но у готовой страницы есть недостаток: информация в ней устаревает. Чтобы не пересобирать весь сайт после каждой правки, используют разные схемы обновления: сборку по расписанию, пересборку отдельных страниц после изменения в системе управления и инкрементальную регенерацию, когда устаревшая страница показывается посетителю, а новая версия готовится в фоне."
+          title: "Limits and conditions in the browser",
+          blocks: [
+            {
+              type: "p",
+              text: "Over-speculation has a cost in bandwidth, memory and processor time, both for users and for the site itself, so Chrome places limits on it. Rules with immediate eagerness have the highest limits, up to fifty prefetches and ten prerenders. Rules that depend on user interaction work in a first in, first out order with a small limit: when a new speculation starts after the limit is reached, the oldest one is cancelled and replaced."
+            },
+            {
+              type: "p",
+              text: "Chrome also prevents speculation in some conditions, for example when Save-Data is on, when energy saver is enabled, when memory is constrained, when a page is opened in a background tab, or when the preload pages setting is turned off. That setting can be turned off by a browser extension, so a share of visitors will never see a prerendered page. Cross-origin iframes on a prerendered page are not rendered until activation by default."
+            }
+          ]
         },
         {
-          type: "ul",
-          items: [
-            "Задайте время жизни кеша для страниц, которые обновляются регулярно",
-            "Очищайте кеш отдельных страниц сразу после изменения содержимого",
-            "Проверяйте дату обновления в разметке и в карте сайта",
-            "Следите за размером HTML: потоковая отправка помогает показывать начало страницы раньше",
-            "Проверяйте ответы сервера и заголовки кеширования для роботов и посетителей"
-          ],
-          style: "check"
+          title: "Practical tips for a site",
+          blocks: [
+            {
+              type: "ul",
+              items: [
+                "Start with a small number of likely next pages, or with document rules and moderate eagerness, and measure the effect before widening the rules.",
+                "Exclude URLs with side effects, such as logout, add to cart and any action that changes data on the server.",
+                "Delay analytics, ad impressions and other counters until the page is activated, using the document.prerendering property and the prerenderingchange event. Otherwise a visit is counted before the person has seen the page.",
+                "Remember that the rules work for full page navigations managed by the browser. A single page app can use them to prerender the application from a previous page, but route changes inside the app cannot be prerendered.",
+                "Speculation rules can be delivered in an HTTP header that points to a JSON file with the type application/speculationrules+json. This helps a CDN or a server add the rules without changing the page content.",
+                "Requests from a speculation can be recognized on the server by the Sec-Purpose header and tags, so a server or CDN can decide whether to serve them from the cache."
+              ]
+            }
+          ]
         },
         {
-          type: "p",
-          text: "Для крупных проектов важно, чтобы кеш не отдавал поисковому роботу устаревшую или неправильную версию. Поэтому после изменения шаблонов и данных стоит открыть несколько страниц без кеша и сравнить их с ответами на практике."
+          title: "Measuring the effect",
+          blocks: [
+            {
+              type: "p",
+              text: "Prerendering can improve Core Web Vitals: the largest contentful paint of an activated page can be close to zero, layout shifts that happen during loading occur before the first view, and interaction to next paint can improve because loading has finished before the visitor interacts. To check that it works, open Chrome DevTools, find the speculative loads panel in the Application tab and look at the status of each rule. In analytics, compare the metrics of prerendered and regular navigations separately, so that the average does not hide the difference."
+            },
+            {
+              type: "callout",
+              variant: "important",
+              text: "Browser prerendering and the prerendering of HTML for search robots solve different tasks. The first speeds up the next visit of a person and does not change what a crawler receives. The second prepares the finished HTML for crawlers and for visitors who have no JavaScript."
+            }
+          ]
         }
       ]
     },
