@@ -322,6 +322,8 @@ const TERMS = {
   "mfa-sayty": ["analiz-teksta", "analiz-relevantnosti", "audit-sajta"],
   "vypadenie-iz-indeksa": ["proverka-indeksacii", "monitoring-pozicii-sayta", "audit-sajta", "http-headers"],
   "prosadka-pozitsiy": ["monitoring-pozicii-sayta", "proverka-indeksacii", "audit-sajta", "analiz-relevantnosti"],
+  "golosovoy-poisk": ["analiz-relevantnosti", "analiz-teksta", "audit-sajta", "proverka-meta-tegov-online"],
+  "assortiment-kak-faktor": ["analiz-relevantnosti", "audit-sajta", "analiz-teksta", "monitoring-pozicii-sayta"],
 
 };
 
