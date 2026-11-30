@@ -7,10 +7,6 @@ export function Footer() {
   return (
     <footer className="border-t border-slate-200 bg-slate-900 text-slate-300">
       <div className="mx-auto max-w-6xl px-4 py-10">
-        <CookieLegalNotice
-          className="mb-8 max-w-4xl text-xs leading-relaxed text-slate-400"
-          linkClassName="text-slate-300 underline underline-offset-2 hover:text-white"
-        />
         <p className="text-sm font-semibold uppercase tracking-wide text-white">
           Контакты технической поддержки
         </p>
@@ -54,7 +50,11 @@ export function Footer() {
             ))}
           </ul>
         </nav>
-        <p className="mt-8 text-xs text-slate-500">{getCopyrightText()}</p>
+        <CookieLegalNotice
+          className="mt-8 max-w-4xl text-xs leading-relaxed text-slate-500"
+          linkClassName="text-slate-400 underline underline-offset-2 hover:text-white"
+        />
+        <p className="mt-3 text-xs text-slate-500">{getCopyrightText()}</p>
       </div>
     </footer>
   );
