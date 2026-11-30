@@ -1,8 +1,10 @@
 # Кабинет — self-host обучающих роликов
 
-**Зачем:** у части пользователей YouTube в браузере не открывается; блоки «Познакомьтесь с модулем…» (`descriptions` + `#video-course`) перестают работать.
+**Зачем:** без YouTube (трансграничка / блокировки); блоки «Познакомьтесь с модулем…» в кабинете и галереи на витрине titlo.ru.
 
 **Решение:** MP4 и постер на своём домене (`/media/module-videos/{youtube_id}.mp4`), без git.
+
+**Витрина (titlo.ru):** `public/media/module-videos` → симлинк/rsync с кабинета; `ModuleVideoGallery` играет `<video src="/media/module-videos/….mp4">`, без iframe YouTube.
 
 ## Папка (не в git)
 
@@ -44,7 +46,8 @@ bash scripts/download-module-videos.sh
 
 ## Проверка
 
-1. Скачать хотя бы `H_wcnUFxHRw.mp4` (модуль «Анализ текста»).
-2. http://localhost:3002/text-analyzer — клик по превью → плеер с `/media/module-videos/…`, без запросов к youtube.com.
-3. Воспроизведение → клик по области видео ставит на паузу (не сбрасывает в начало).
-4. Удалить один mp4 — для этого ID снова fallback на YouTube по клику.
+1. Скачать манифест: `bash scripts/download-module-videos.sh` (нужны yt-dlp ≥ 2026.11 + ffmpeg).
+2. http://localhost:3002/monitoring (или `/monitoring-v2`) — клик по превью → `<video>` с `/media/module-videos/…`, без youtube.com.
+3. http://localhost:3003/monitoring-pozicii-sayta/ — галерея играет локальный MP4 (симлинк `titlo.ru/public/media/module-videos`).
+4. Воспроизведение в кабинете → клик по области видео ставит на паузу (не сбрасывает в начало).
+5. Нет mp4 на диске → в кабинете пока fallback на YouTube (layout `iframe_api`); на витрине плеер без файла не стартует.

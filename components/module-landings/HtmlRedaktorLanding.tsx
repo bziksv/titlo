@@ -286,7 +286,7 @@ export function HtmlRedaktorLanding({ module }: Props) {
               title="Видео: обзор редактора"
               lead="Как ввести текст, оформить блок и получить HTML."
               items={HTML_EDITOR_VIDEOS.map((v) => ({
-                embedUrl: `https://www.youtube.com/embed/${v.id}`,
+                embedUrl: v.id,
                 title: v.title,
                 description: v.description,
               }))}

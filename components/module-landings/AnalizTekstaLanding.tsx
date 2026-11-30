@@ -303,7 +303,7 @@ export function AnalizTekstaLanding({ module }: Props) {
               title="Видео: анализ текста"
               lead="Как запустить проверку и читать таблицу результата."
               items={TEXT_ANAL_VIDEOS.map((v) => ({
-                embedUrl: `https://www.youtube.com/embed/${v.id}`,
+                embedUrl: v.id,
                 title: v.title,
                 description: v.description,
               }))}

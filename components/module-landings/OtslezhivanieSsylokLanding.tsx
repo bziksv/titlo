@@ -342,7 +342,7 @@ export function OtslezhivanieSsylokLanding({ module }: Props) {
               title="Видео: отслеживание ссылок"
               lead="Как вставить фразы и работать с таблицей результата."
               items={LINK_TRACK_VIDEOS.map((v) => ({
-                embedUrl: `https://www.youtube.com/embed/${v.id}`,
+                embedUrl: v.id,
                 title: v.title,
                 description: v.description,
               }))}

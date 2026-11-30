@@ -190,9 +190,18 @@ function applyWebsiteScope(html) {
 function patchRecommendationRules(html) {
   let out = html;
 
+  // unpkg / cdnjs / YouTube больше не используем (библиотеки и ролики self-host).
   out = out.replace(
-    /<li><a href="https:\/\/unpkg\.com\/">https:\/\/unpkg\.com\/<\/a>\s*[-—]\s*глобальная сеть доставки контента\.<\/li>/gi,
-    "<li><a href=\"https://unpkg.com/\">https://unpkg.com/</a> — глобальная сеть доставки контента; в личном кабинете cabinet.titlo.ru используется для подгрузки библиотеки иконок Ionicons (отображение пиктограмм в интерфейсе).</li>",
+    /<li><a href="https:\/\/unpkg\.com\/">https:\/\/unpkg\.com\/<\/a>[^<]*<\/li>/gi,
+    "",
+  );
+  out = out.replace(
+    /<li><a href="https:\/\/cdnjs\.cloudflare\.com\/">https:\/\/cdnjs\.cloudflare\.com\/<\/a>[^<]*<\/li>/gi,
+    "",
+  );
+  out = out.replace(
+    /<li><a href="https:\/\/img\.youtube\.com\/">https:\/\/img\.youtube\.com\/<\/a>\s*[-—]\s*CDN Youtube\.<\/li>/gi,
+    "",
   );
 
   out = out.replace(
@@ -203,20 +212,23 @@ function patchRecommendationRules(html) {
   const thirdPartyExtras = [
     '<li><a href="https://mc.yandex.ru/">https://mc.yandex.ru/</a> — сервис Яндекс Метрики; используется на сайте titlo.ru и в личном кабинете cabinet.titlo.ru для сбора и анализа статистики посещений, действий пользователей и достижения целей.</li>',
     '<li><a href="https://mc.yandex.com/">https://mc.yandex.com/</a> — международный домен сервиса Яндекс Метрики (зеркало mc.yandex.ru); используется для тех же целей сбора и анализа статистики посещений.</li>',
-    '<li><a href="https://cdnjs.cloudflare.com/">https://cdnjs.cloudflare.com/</a> — CDN проекта cdnjs (Cloudflare); используется для подгрузки сторонних библиотек с открытым исходным кодом (в т.ч. JSZip, pdfmake, Font Awesome, CKEditor) на сайте titlo.ru и в личном кабинете cabinet.titlo.ru.</li>',
     '<li><a href="https://top-fwz1.mail.ru/">https://top-fwz1.mail.ru/</a> — сервис Top.Mail.Ru (пиксель VK Рекламы); используется на сайте titlo.ru и в личном кабинете cabinet.titlo.ru для сбора и анализа статистики посещений, действий пользователей и достижения рекламных целей.</li>',
   ].join("");
 
   if (!out.includes("https://mc.yandex.ru/")) {
+    // Вставить метрики после маркера списка сторонних сервисов / первого <ul> с https.
     out = out.replace(
-      /(<li><a href="https:\/\/img\.youtube\.com\/">https:\/\/img\.youtube\.com\/<\/a>\s*[-—]\s*CDN Youtube\.<\/li>)/gi,
-      `$1${thirdPartyExtras}`,
+      /(<ul>(?:\s*<li><a href="https:\/\/)(?!mc\.yandex)/i,
+      `<ul>${thirdPartyExtras}<li><a href="https://`,
     );
+    if (!out.includes("https://mc.yandex.ru/")) {
+      out = out.replace(/(<\/ul>\s*<p>\s*9\.)/i, `${thirdPartyExtras}$1`);
+    }
   }
 
-  if (!out.includes("https://top-fwz1.mail.ru/")) {
+  if (!out.includes("https://top-fwz1.mail.ru/") && out.includes("https://mc.yandex.com/")) {
     out = out.replace(
-      /(<li><a href="https:\/\/cdnjs\.cloudflare\.com\/">https:\/\/cdnjs\.cloudflare\.com\/<\/a>[^<]*<\/li>)/gi,
+      /(<li><a href="https:\/\/mc\.yandex\.com\/">https:\/\/mc\.yandex\.com\/<\/a>[^<]*<\/li>)/gi,
       `$1<li><a href="https://top-fwz1.mail.ru/">https://top-fwz1.mail.ru/</a> — сервис Top.Mail.Ru (пиксель VK Рекламы); используется на сайте titlo.ru и в личном кабинете cabinet.titlo.ru для сбора и анализа статистики посещений, действий пользователей и достижения рекламных целей.</li>`,
     );
   }

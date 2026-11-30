@@ -292,7 +292,7 @@ export function MonitoringSaytovLanding({ module }: Props) {
               title="Видео: мониторинг сайтов"
               lead="Как добавить проект и настроить оповещения."
               items={SITE_MON_VIDEOS.map((v) => ({
-                embedUrl: `https://www.youtube.com/embed/${v.id}`,
+                embedUrl: v.id,
                 title: v.title,
                 description: v.description,
               }))}

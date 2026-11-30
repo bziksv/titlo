@@ -303,7 +303,7 @@ export function KlasterizatorKlyuchevykhSlovLanding({ module }: Props) {
               title="Видео: кластеризатор"
               lead="Как запустить кластеризацию и работать с таблицей кластеров."
               items={CLUSTER_VIDEOS.map((v) => ({
-                embedUrl: `https://www.youtube.com/embed/${v.id}`,
+                embedUrl: v.id,
                 title: v.title,
                 description: v.description,
               }))}

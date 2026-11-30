@@ -285,7 +285,7 @@ export function PodschetDlinyTekstaLanding({ module }: Props) {
               title="Видео: подсчёт длины текста"
               lead="Как вставить фрагмент и прочитать статистику."
               items={TEXT_LENGTH_VIDEOS.map((v) => ({
-                embedUrl: `https://www.youtube.com/embed/${v.id}`,
+                embedUrl: v.id,
                 title: v.title,
                 description: v.description,
               }))}

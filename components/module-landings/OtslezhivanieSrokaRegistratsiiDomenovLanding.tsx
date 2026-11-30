@@ -334,7 +334,7 @@ export function OtslezhivanieSrokaRegistratsiiDomenovLanding({ module }: Props) 
               title="Видео: отслеживание доменов"
               lead="Как добавить домены и читать таблицу отслеживания."
               items={DOMAIN_REG_VIDEOS.map((v) => ({
-                embedUrl: `https://www.youtube.com/embed/${v.id}`,
+                embedUrl: v.id,
                 title: v.title,
                 description: v.description,
               }))}

@@ -1,6 +1,8 @@
-/** Из URL embed или watch извлекает id ролика YouTube */
+/** Из URL embed/watch или голого id извлекает id ролика (для self-host путей). */
 export function youtubeVideoId(url: string): string | null {
-  const m = url.match(/(?:embed\/|v=|youtu\.be\/)([a-zA-Z0-9_-]{11})/);
+  const trimmed = url.trim();
+  if (/^[a-zA-Z0-9_-]{11}$/.test(trimmed)) return trimmed;
+  const m = trimmed.match(/(?:embed\/|v=|youtu\.be\/)([a-zA-Z0-9_-]{11})/);
   return m?.[1] ?? null;
 }
 

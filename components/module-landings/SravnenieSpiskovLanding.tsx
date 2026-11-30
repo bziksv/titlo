@@ -285,7 +285,7 @@ export function SravnenieSpiskovLanding({ module }: Props) {
               title="Видео: сравнение списков"
               lead="Как заполнить столбцы и получить пересечение."
               items={LIST_COMPARE_VIDEOS.map((v) => ({
-                embedUrl: `https://www.youtube.com/embed/${v.id}`,
+                embedUrl: v.id,
                 title: v.title,
                 description: v.description,
               }))}

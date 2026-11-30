@@ -7,3 +7,5 @@ scripts/topvisor-crawl.local.env
 .DS_Store
 *.pem
 npm-debug.log*
+# Self-host роликов (~1GB) — симлинк/rsync с кабинета, не в git
+/public/media/module-videos

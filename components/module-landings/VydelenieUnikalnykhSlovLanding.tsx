@@ -303,7 +303,7 @@ export function VydelenieUnikalnykhSlovLanding({ module }: Props) {
               title="Видео: выделение уникальных слов"
               lead="Как вставить фразы и работать с таблицей результата."
               items={UNIQUE_WORDS_VIDEOS.map((v) => ({
-                embedUrl: `https://www.youtube.com/embed/${v.id}`,
+                embedUrl: v.id,
                 title: v.title,
                 description: v.description,
               }))}

@@ -67,7 +67,7 @@ export function MonitoringV2Footer({ options, optionsSection, plain, videos, faq
               lead={fu.videoLead ?? "Короткие уроки по интерфейсу и сценарию."}
               note={fu.videoNote}
               items={videos.map((v) => ({
-                embedUrl: `https://www.youtube.com/embed/${v.id}`,
+                embedUrl: v.id,
                 title: v.title,
                 description: v.description,
               }))}

@@ -27,10 +27,13 @@
 - **Laravel** — источник правды для данных, лимитов демо, регистрации.
 - **Next** — маркетинг, SEO, интерактив демо, BFF-прокси (без секретов в браузере).
 - **Битрикс / Kraken** — не используется в этом репозитории (миграция контента отдельно).
+- **Без зарубежных CDN на живых страницах** — скрипты/стили/шрифты только со своего хоста (`public/vendor/*` на titlo, `public/plugins/*` в кабинете). Не подключать unpkg, cdnjs, jsDelivr, Google Fonts, cdn.datatables.net, YouTube. Список в `/legal/doc/recommendation-rules/` должен совпадать с фактом.
+- **Обучающие ролики** — self-host MP4/постеры: кабинет `public/media/module-videos/`, витрина — тот же каталог (симлинк/rsync, вне git). UI: `ModuleVideoGallery` → `<video>`, кабинет — `ModuleVideos::rewriteDescriptionHtml`. См. [cabinet-module-videos.md](./cabinet-module-videos.md).
 
 ## Репозиторий
 
 - `app/` — App Router, API routes
 - `components/` — UI (по эталонам из `docs/examples/`)
 - `lib/` — клиент lk, конфиг
+- `public/vendor/` — self-host библиотек для демо (CKEditor, Font Awesome)
 - `docs/` — описание «что и как»

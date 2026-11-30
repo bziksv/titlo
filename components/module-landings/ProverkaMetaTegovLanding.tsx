@@ -285,7 +285,7 @@ export function ProverkaMetaTegovLanding({ module }: Props) {
               title="Видео: мониторинг мета-тегов"
               lead="Как отправить URL и прочитать отчёт."
               items={META_MON_VIDEOS.map((v) => ({
-                embedUrl: `https://www.youtube.com/embed/${v.id}`,
+                embedUrl: v.id,
                 title: v.title,
                 description: v.description,
               }))}

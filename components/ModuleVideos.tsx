@@ -15,7 +15,7 @@ export function ModuleVideos({ title, lead, videos }: Props) {
       const id = youtubeVideoId(embedUrl);
       if (!id) return null;
       return {
-        embedUrl,
+        embedUrl: id,
         title: `Обучающее видео ${i + 1}`,
       };
     })

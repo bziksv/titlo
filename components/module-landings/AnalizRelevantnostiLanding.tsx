@@ -259,7 +259,7 @@ export function AnalizRelevantnostiLanding({ module }: Props) {
               title="Видео: знакомство и практика"
               lead="Четыре урока по работе с модулем: интерфейс, страница услуги, карточка товара и категория каталога. Выберите ролик в списке."
               items={RELEVANCE_VIDEOS.map((v) => ({
-                embedUrl: `https://www.youtube.com/embed/${v.id}`,
+                embedUrl: v.id,
                 title: v.title,
                 description: v.description,
               }))}

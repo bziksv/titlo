@@ -268,7 +268,7 @@ export function MonitoringPoziciiLanding({ module }: Props) {
               title="Видео: мониторинг и отчёты"
               lead="Четыре урока: интерфейс, проекты, конкуренты и выгрузка результатов."
               items={MONITORING_VIDEOS.map((v) => ({
-                embedUrl: `https://www.youtube.com/embed/${v.id}`,
+                embedUrl: v.id,
                 title: v.title,
                 description: v.description,
               }))}

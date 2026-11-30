@@ -5,8 +5,8 @@ export const HTML_EDITOR_DEMO_MODULE = "html-redaktor" as const;
 export const HTML_EDITOR_FULL_MAX_PROJECTS = 20;
 export const HTML_EDITOR_FULL_MAX_TEXTS = 30;
 
-export const CKEDITOR_CDN_URL =
-  "https://cdnjs.cloudflare.com/ajax/libs/ckeditor/4.20.1/ckeditor.js";
+/** Self-host: public/vendor/ckeditor (без cdnjs / внешних CDN). */
+export const CKEDITOR_CDN_URL = "/vendor/ckeditor/ckeditor.js";
 
 export const HTML_EDITOR_DEMO_LAYOUT_KEY = "titlo-he-demo-layout";
 

@@ -1,12 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import {
-  youtubeEmbedUrl,
-  youtubeThumbUrl,
-  youtubeVideoId,
-  youtubeWatchUrl,
-} from "@/lib/youtube";
+import { moduleVideoPosterSrc, moduleVideoSrc } from "@/lib/module-video-media";
+import { youtubeVideoId } from "@/lib/youtube";
 
 export type GalleryVideo = {
   embedUrl: string;
@@ -50,7 +46,7 @@ export function ModuleVideoGallery({
 
   if (!parsed.length || !active) return null;
 
-  const showEmbed = playingId === active.id;
+  const showPlayer = playingId === active.id;
 
   return (
     <section>
@@ -66,14 +62,16 @@ export function ModuleVideoGallery({
         <div className="min-w-0">
           <div className="overflow-hidden rounded-2xl bg-slate-900 shadow-lg ring-1 ring-slate-200">
             <div className="relative aspect-video w-full">
-              {showEmbed ? (
-                <iframe
+              {showPlayer ? (
+                <video
                   key={active.id}
-                  src={youtubeEmbedUrl(active.id)}
-                  title={active.title}
-                  className="absolute inset-0 h-full w-full"
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                  allowFullScreen
+                  className="absolute inset-0 h-full w-full bg-black"
+                  src={moduleVideoSrc(active.id)}
+                  poster={moduleVideoPosterSrc(active.id)}
+                  controls
+                  autoPlay
+                  playsInline
+                  preload="metadata"
                 />
               ) : (
                 <button
@@ -83,7 +81,7 @@ export function ModuleVideoGallery({
                 >
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
-                    src={youtubeThumbUrl(active.id)}
+                    src={moduleVideoPosterSrc(active.id)}
                     alt=""
                     loading="lazy"
                     decoding="async"
@@ -104,14 +102,6 @@ export function ModuleVideoGallery({
               )}
             </div>
           </div>
-          <a
-            href={youtubeWatchUrl(active.id)}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-3 inline-flex text-sm font-medium text-brand-600 hover:text-brand-700"
-          >
-            Открыть на YouTube ↗
-          </a>
         </div>
 
         <ul className="flex gap-3 overflow-x-auto pb-2 lg:flex-col lg:overflow-visible lg:pb-0">
@@ -136,7 +126,7 @@ export function ModuleVideoGallery({
                   <span className="relative block h-16 w-28 shrink-0 overflow-hidden rounded-lg bg-slate-200">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
-                      src={youtubeThumbUrl(video.id)}
+                      src={moduleVideoPosterSrc(video.id)}
                       alt=""
                       loading="lazy"
                       decoding="async"

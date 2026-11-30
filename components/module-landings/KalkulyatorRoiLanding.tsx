@@ -278,7 +278,7 @@ export function KalkulyatorRoiLanding({ module }: Props) {
               title="Видео: калькулятор ROI"
               lead="Как заполнить поля и получить метрики кампании."
               items={ROI_CALC_VIDEOS.map((v) => ({
-                embedUrl: `https://www.youtube.com/embed/${v.id}`,
+                embedUrl: v.id,
                 title: v.title,
                 description: v.description,
               }))}
