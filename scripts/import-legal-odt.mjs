@@ -24,7 +24,7 @@ const DOCS = [
     slug: "privacy-policy",
     title: "Политика обработки персональных данных",
     metaTitle: "Политика обработки персональных данных",
-    version: "21.04.2026",
+    version: "30.11.2026",
   },
   {
     file: "cookies-titlo.odt",
@@ -218,7 +218,7 @@ function patchRecommendationRules(html) {
   if (!out.includes("https://mc.yandex.ru/")) {
     // Вставить метрики после маркера списка сторонних сервисов / первого <ul> с https.
     out = out.replace(
-      /(<ul>(?:\s*<li><a href="https:\/\/)(?!mc\.yandex)/i,
+      /(<ul>\s*<li><a href="https:\/\/)(?!mc\.yandex)/i,
       `<ul>${thirdPartyExtras}<li><a href="https://`,
     );
     if (!out.includes("https://mc.yandex.ru/")) {
@@ -236,11 +236,51 @@ function patchRecommendationRules(html) {
   return out;
 }
 
+/**
+ * Трансграничная передача ПДн не ведётся (без уведомления РКН) —
+ * убираем термин и «разрешительные» п. 2.5.5–2.5.6 из politics-titlo.odt.
+ */
+function patchPrivacyPolicy(html) {
+  let out = html;
+
+  out = out.replace(
+    /<tr><td><b>Трансграничная передача персональных данных<\/b><\/td><td>\s*Передача персональных данных на территорию иностранного государства[^<]*<\/td><\/tr>/gi,
+    "",
+  );
+
+  out = out.replace(
+    /<p>2\.5\.5\.\s*В случае необходимости осуществления трансграничной передачи персональных данных[\s\S]*?<\/p>/gi,
+    "<p>2.5.5. ИП не осуществляет трансграничную передачу персональных данных. Обработка персональных данных субъектов ПДн, в том числе хранение, осуществляется с использованием баз данных, находящихся на территории Российской Федерации.</p>",
+  );
+
+  out = out.replace(
+    /<p>2\.5\.6\.\s*Трансграничная передача персональных данных[\s\S]*?<\/p>\s*<p>&nbsp;\s*&nbsp;\s*• наличия согласия[\s\S]*?<\/p>\s*<p>&nbsp;\s*&nbsp;\s*• исполнения договора[\s\S]*?<\/p>\s*<p>&nbsp;\s*&nbsp;\s*• в иных случаях[\s\S]*?<\/p>/gi,
+    "",
+  );
+
+  // На случай иной разметки маркеров после textutil
+  out = out.replace(/<p>2\.5\.6\.\s*Трансграничная передача персональных данных[\s\S]*?<\/p>/gi, "");
+  out = out.replace(
+    /<p>&nbsp;\s*&nbsp;\s*• наличия согласия в письменной форме субъекта персональных данных;<\/p>\s*<p>&nbsp;\s*&nbsp;\s*• исполнения договора, стороной которого является субъект персональных данных;<\/p>\s*<p>&nbsp;\s*&nbsp;\s*• в иных случаях, установленных законодательством РФ\.<\/p>/gi,
+    "",
+  );
+
+  out = out.replace(
+    /Версия от 21\.04\.2026 г/gi,
+    "Версия от 30.11.2026 г",
+  );
+
+  return out;
+}
+
 function convertOdt(odtPath, slug) {
   const raw = hasTextutil() ? odtToHtmlTextutil(odtPath) : odtToHtmlPython(odtPath);
   let html = normalizeBodyHtml(raw);
   if (slug === "recommendation-rules") {
     html = patchRecommendationRules(html);
+  }
+  if (slug === "privacy-policy") {
+    html = patchPrivacyPolicy(html);
   }
   return html;
 }

@@ -28,6 +28,7 @@
 - **Next** — маркетинг, SEO, интерактив демо, BFF-прокси (без секретов в браузере).
 - **Битрикс / Kraken** — не используется в этом репозитории (миграция контента отдельно).
 - **Без зарубежных CDN на живых страницах** — скрипты/стили/шрифты только со своего хоста (`public/vendor/*` на titlo, `public/plugins/*` в кабинете). Не подключать unpkg, cdnjs, jsDelivr, Google Fonts, cdn.datatables.net, YouTube. Список в `/legal/doc/recommendation-rules/` должен совпадать с фактом.
+- **Без трансграничной передачи ПДн** — в `/legal/doc/privacy-policy/` (п. 2.5.5) прямо указано, что трансграничная передача не осуществляется; термин убран из п. 1.2. Живой текст — `lib/content/privacy-policy.ts` (не ODT-generated).
 - **Обучающие ролики** — MP4/постеры один раз на витрине `titlo.ru/media/module-videos/` (вне git). Кабинет ссылается на эти URL (`CABINET_MODULE_VIDEOS_BASE_URL`), без второй копии. UI: `ModuleVideoGallery` → `<video>`, кабинет — `ModuleVideos::rewriteDescriptionHtml`. См. [cabinet-module-videos.md](./cabinet-module-videos.md).
 
 ## Репозиторий
