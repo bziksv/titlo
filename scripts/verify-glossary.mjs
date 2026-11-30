@@ -324,6 +324,9 @@ const TERMS = {
   "prosadka-pozitsiy": ["monitoring-pozicii-sayta", "proverka-indeksacii", "audit-sajta", "analiz-relevantnosti"],
   "golosovoy-poisk": ["analiz-relevantnosti", "analiz-teksta", "audit-sajta", "proverka-meta-tegov-online"],
   "assortiment-kak-faktor": ["analiz-relevantnosti", "audit-sajta", "analiz-teksta", "monitoring-pozicii-sayta"],
+  "kraulingovyy-byudzhet": ["audit-sajta", "proverka-indeksacii", "http-headers", "monitoring-pozicii-sayta"],
+  "parkovka-domena": ["audit-sajta", "http-headers", "proverka-indeksacii"],
+  "kirillicheskiy-domen": ["audit-sajta", "http-headers", "proverka-indeksacii"],
 
 };
 
