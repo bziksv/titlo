@@ -327,6 +327,8 @@ const TERMS = {
   "kraulingovyy-byudzhet": ["audit-sajta", "proverka-indeksacii", "http-headers", "monitoring-pozicii-sayta"],
   "parkovka-domena": ["audit-sajta", "http-headers", "proverka-indeksacii"],
   "kirillicheskiy-domen": ["audit-sajta", "http-headers", "proverka-indeksacii"],
+  "meta-refresh": ["http-headers", "audit-sajta", "proverka-indeksacii"],
+  "spambrain": ["monitoring-pozicii-sayta", "otslezhivanie-ssylok", "audit-sajta", "proverka-indeksacii"],
 
 };
 
