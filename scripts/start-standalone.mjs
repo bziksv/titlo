@@ -16,24 +16,34 @@ if (!existsSync(path.join(STANDALONE, "server.js"))) {
   process.exit(1);
 }
 
-cpSync(path.join(ROOT, "public"), path.join(STANDALONE, "public"), { recursive: true });
+const mediaSrc = path.join(ROOT, "public/media/module-videos");
+const mediaDst = path.join(STANDALONE, "public/media/module-videos");
+
+// Не копировать ~1GB роликов и не падать, если на месте уже симлинк/каталог.
+try {
+  rmSync(mediaDst, { recursive: true, force: true });
+} catch {
+  /* нет пути */
+}
+
+cpSync(path.join(ROOT, "public"), path.join(STANDALONE, "public"), {
+  recursive: true,
+  filter: (src) => {
+    const rel = path.relative(path.join(ROOT, "public"), src);
+    return rel !== "media/module-videos" && !rel.startsWith(`media/module-videos${path.sep}`);
+  },
+});
 mkdirSync(path.join(STANDALONE, ".next"), { recursive: true });
 cpSync(path.join(ROOT, ".next/static"), path.join(STANDALONE, ".next/static"), {
   recursive: true,
 });
 
-// Self-host ролики (~1GB) не копируем в standalone — симлинк на public/media/module-videos.
-const mediaSrc = path.join(ROOT, "public/media/module-videos");
-const mediaDst = path.join(STANDALONE, "public/media/module-videos");
 if (existsSync(mediaSrc)) {
   mkdirSync(path.join(STANDALONE, "public/media"), { recursive: true });
   try {
-    const st = lstatSync(mediaDst);
-    if (st.isSymbolicLink() || st.isDirectory() || st.isFile()) {
-      rmSync(mediaDst, { recursive: true, force: true });
-    }
+    rmSync(mediaDst, { recursive: true, force: true });
   } catch {
-    /* no previous path */
+    /* нет пути */
   }
   symlinkSync(mediaSrc, mediaDst);
   console.log(`Linked module-videos → ${mediaSrc}`);
