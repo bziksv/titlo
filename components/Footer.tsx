@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { CookieLegalNotice } from "@/components/CookieLegalNotice";
 import { LEGAL_NAV } from "@/lib/content/legal";
 import { getCopyrightText, NAV_MODULES, SITE } from "@/lib/site";
 
@@ -6,6 +7,10 @@ export function Footer() {
   return (
     <footer className="border-t border-slate-200 bg-slate-900 text-slate-300">
       <div className="mx-auto max-w-6xl px-4 py-10">
+        <CookieLegalNotice
+          className="mb-8 max-w-4xl text-xs leading-relaxed text-slate-400"
+          linkClassName="text-slate-300 underline underline-offset-2 hover:text-white"
+        />
         <p className="text-sm font-semibold uppercase tracking-wide text-white">
           Контакты технической поддержки
         </p>
