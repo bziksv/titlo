@@ -339,6 +339,7 @@ const TERMS = {
   "direktiva-host": ["http-headers", "audit-sajta", "proverka-indeksacii"],
   "google-hummingbird": ["analiz-relevantnosti", "sbor-poiskovykh-podskazok", "monitoring-pozicii-sayta"],
   "vizit": ["monitoring-pozicii-sayta", "utm-metki", "audit-sajta"],
+  "sokhranennaya-kopiya": ["proverka-indeksacii", "http-headers", "audit-sajta"],
 
 };
 
