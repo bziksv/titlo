@@ -329,6 +329,8 @@ const TERMS = {
   "kirillicheskiy-domen": ["audit-sajta", "http-headers", "proverka-indeksacii"],
   "meta-refresh": ["http-headers", "audit-sajta", "proverka-indeksacii"],
   "spambrain": ["monitoring-pozicii-sayta", "otslezhivanie-ssylok", "audit-sajta", "proverka-indeksacii"],
+  "google-penguin": ["otslezhivanie-ssylok", "monitoring-pozicii-sayta", "audit-sajta"],
+  "google-panda": ["audit-sajta", "analiz-teksta", "proverka-indeksacii", "monitoring-pozicii-sayta"],
 
 };
 
