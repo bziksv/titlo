@@ -97,6 +97,10 @@ pm2 restart titlo-site
 curl -s http://127.0.0.1:3003/api/health/
 ```
 
+**Обучающие ролики** (вне git, ~1 ГБ): rsync `cabinet…/public/media/module-videos/` →  
+`/var/www/titlo_ru_usr/data/www/titlo.ru/public/media/module-videos/`.  
+Nginx отдаёт `/media/` напрямую (см. [nginx-titlo.example.conf](./nginx-titlo.example.conf)); `scripts/start-standalone.mjs` симлинкует каталог в standalone.
+
 ## Локальная разработка (Mac)
 
 ```bash
