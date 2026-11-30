@@ -331,6 +331,8 @@ const TERMS = {
   "spambrain": ["monitoring-pozicii-sayta", "otslezhivanie-ssylok", "audit-sajta", "proverka-indeksacii"],
   "google-penguin": ["otslezhivanie-ssylok", "monitoring-pozicii-sayta", "audit-sajta"],
   "google-panda": ["audit-sajta", "analiz-teksta", "proverka-indeksacii", "monitoring-pozicii-sayta"],
+  "dolya-trafika-iz-poiska": ["monitoring-pozicii-sayta", "audit-sajta", "proverka-indeksacii"],
+  "unikalnyy-posetitel": ["monitoring-pozicii-sayta", "audit-sajta", "proverka-indeksacii"],
 
 };
 
