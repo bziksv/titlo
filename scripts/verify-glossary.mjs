@@ -333,6 +333,12 @@ const TERMS = {
   "google-panda": ["audit-sajta", "analiz-teksta", "proverka-indeksacii", "monitoring-pozicii-sayta"],
   "dolya-trafika-iz-poiska": ["monitoring-pozicii-sayta", "audit-sajta", "proverka-indeksacii"],
   "unikalnyy-posetitel": ["monitoring-pozicii-sayta", "audit-sajta", "proverka-indeksacii"],
+  "favikon-v-vydache": ["http-headers", "audit-sajta", "proverka-indeksacii"],
+  "spam-v-kommentariyakh": ["otslezhivanie-ssylok", "audit-sajta", "proverka-meta-tegov-online"],
+  "popunder-klikander": ["monitoring-pozicii-sayta", "audit-sajta", "http-headers"],
+  "direktiva-host": ["http-headers", "audit-sajta", "proverka-indeksacii"],
+  "google-hummingbird": ["analiz-relevantnosti", "sbor-poiskovykh-podskazok", "monitoring-pozicii-sayta"],
+  "vizit": ["monitoring-pozicii-sayta", "utm-metki", "audit-sajta"],
 
 };
 
