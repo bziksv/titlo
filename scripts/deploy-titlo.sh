@@ -11,7 +11,7 @@ fail() { printf '%s\n' "$*" >&2; exit 1; }
 [[ $(id -u) == 0 ]] || fail 'Only root may deploy titlo-site (PM2_HOME=/root/.pm2)'
 [[ $# == 1 && $1 =~ ^[0-9a-f]{40}$ ]] || fail 'Usage: bash scripts/deploy-titlo.sh <verified full 40-character commit SHA>'
 SHA=$1
-for tool in flock git npm node pm2 python3 lsof; do command -v "$tool" >/dev/null || fail "Missing $tool"; done
+for tool in flock git npm node pm2 python3 ss; do command -v "$tool" >/dev/null || fail "Missing $tool"; done
 exec 9>/run/lock/titlo-deploy.lock
 flock -n 9 || fail 'Another titlo deployment is running'
 [[ -f /root/.pm2/pm2.pid ]] || fail 'Existing root PM2 daemon required; do not bootstrap another daemon'
@@ -70,7 +70,7 @@ PROBE_PORT=$(python3 -c 'import socket; s=socket.socket(); s.bind(("127.0.0.1",0
 PROBE_PID=$!
 wait_health "$PROBE_PORT"
 kill -0 "$PROBE_PID" || fail 'Probe process exited'
-[[ $(lsof -t -nP -iTCP:"$PROBE_PORT" -sTCP:LISTEN | sort -u) == "$PROBE_PID" ]] || fail 'Probe listener does not match the new release process'
+[[ $(python3 "$CHECK" listener-pids "$PROBE_PORT") == "$PROBE_PID" ]] || fail 'Probe listener does not match the new release process'
 kill "$PROBE_PID"
 wait "$PROBE_PID" || true
 PROBE_PID=

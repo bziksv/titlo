@@ -96,11 +96,36 @@ class Response:
 valid = b'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://titlo.ru/</loc></url></urlset>'
 for payload, ok in [(valid,True),(valid[:-8],False),(b'<html/>',False),(valid.replace(b'https://titlo.ru/',b'https://wrong.ru/'),False)]:
     responses=iter([Response(b'ok'), Response(b'home'), Response(payload)])
-    with patch.object(m.urllib.request, 'urlopen', side_effect=lambda *a,**kw: next(responses)):
+    with patch.object(m.urllib.request.OpenerDirector, 'open', side_effect=lambda *a,**kw: next(responses)):
         try: m.health(12345)
         except Exception:
             assert not ok
         else: assert ok
+# Proxy environment is ignored by an explicit empty ProxyHandler; redirects fail closed.
+with patch.dict(m.os.environ, {'HTTP_PROXY':'http://invalid:9', 'HTTPS_PROXY':'http://invalid:9', 'ALL_PROXY':'http://invalid:9'}):
+    with patch.object(m.urllib.request, 'build_opener') as build:
+        build.return_value.open.side_effect = [Response(b'ok'), Response(b'home'), Response(valid)]
+        m.health(3003)
+        handlers = build.call_args.args
+        assert isinstance(handlers[0], m.urllib.request.ProxyHandler)
+        assert handlers[0].proxies == {}
+        assert isinstance(handlers[1], m.NoHealthRedirect)
+        assert build.return_value.open.call_args_list[0].args[0] == 'http://127.0.0.1:3003/api/health/'
+rejects(lambda: m.NoHealthRedirect().redirect_request(SimpleNamespace(full_url='http://127.0.0.1:3003/'), None, 302, 'Found', {}, 'https://titlo.ru/'))
+# IPv4, IPv6, wildcard, multiple descriptors/PIDs and sockets.
+for address in ('0.0.0.0:3003', '[::]:3003', '*:3003', '127.0.0.1:3003'):
+    line = f'LISTEN 0 511 {address} *:* users:(("next-server",pid=1155757,fd=22))'
+    assert m.parse_listener_pids(line) == {1155757}
+assert m.parse_listener_pids('LISTEN 0 511 *:3003 *:* users:(("node",pid=12,fd=2),("node",pid=13,fd=3))\nLISTEN 0 511 127.0.0.1:3003 *:* users:(("node",pid=12,fd=4))') == {12,13}
+for output in ('', 'LISTEN 0 511 *:3003 *:*', 'LISTEN 0 511 *:3003 *:* users:(("node",pid=0,fd=3))', 'LISTEN 0 511 *:3003 *:* users:(("node",pid=12,fd=3))\nLISTEN 0 511 [::]:3003 *:*'):
+    rejects(lambda: m.parse_listener_pids(output))
+with patch.object(m.subprocess, 'run', return_value=SimpleNamespace(stdout='LISTEN 0 511 *:3003 *:* users:(("node",pid=12,fd=3))')) as run:
+    assert m.listener_pids(3003) == {12}
+    assert run.call_args.args[0] == ['ss','-H','-lntp','sport','=',':3003']
+with patch.object(m.subprocess, 'run', side_effect=m.subprocess.CalledProcessError(1, 'ss')):
+    try: m.listener_pids(3003)
+    except m.subprocess.CalledProcessError: pass
+    else: raise AssertionError('ss failure accepted')
 # A stopped historical duplicate is allowed, but an online saved duplicate is not.
 with patch.object(m.pwd, 'getpwall', return_value=[SimpleNamespace(pw_uid=1000,pw_dir='/fake')]), patch.object(pathlib.Path,'exists',return_value=True):
     with patch.object(pathlib.Path,'read_text',return_value='[{"name":"titlo-site","status":"online"}]'):
@@ -133,4 +158,6 @@ test("deployment builds isolated archive and preflights before promotion", () =>
   assert(script.indexOf('preflight "$ROLLBACK"') < script.indexOf('PROMOTED=1'));
   assert.match(script, /pm2 start "\$ROLLBACK"/);
   assert.match(script, /Probe listener does not match/);
+  assert.match(script, /python3 "\$CHECK" listener-pids "\$PROBE_PORT"/);
+  assert.doesNotMatch(script, /lsof/);
 });

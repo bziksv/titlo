@@ -4,6 +4,7 @@ import json
 import os
 import pathlib
 import pwd
+import re
 import subprocess
 import sys
 import urllib.request
@@ -69,13 +70,43 @@ def reject_other_pm2():
             pass
 
 
+def parse_listener_pids(output):
+    """ss is port-filtered; require PID attribution for every listening socket."""
+    pids = set()
+    lines = [line for line in output.splitlines() if line.strip()]
+    if not lines:
+        raise RuntimeError("No listening socket returned by ss")
+    for line in lines:
+        found = re.findall(r"\bpid=([0-9]+)\b", line)
+        if not found or any(int(pid) <= 0 for pid in found):
+            raise RuntimeError("Listening socket has no valid PID attribution: " + line)
+        pids.update(int(pid) for pid in found)
+    return pids
+
+
+def listener_pids(port):
+    port = int(port)
+    if not 1 <= port <= 65535:
+        raise ValueError("Invalid TCP port")
+    result = subprocess.run(["ss", "-H", "-lntp", "sport", "=", f":{port}"],
+                            capture_output=True, text=True, check=True)
+    return parse_listener_pids(result.stdout)
+
+
+class NoHealthRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        raise RuntimeError(f"Health endpoint redirected (HTTP {code}): {req.full_url}")
+
+
 def health(port):
-    base = f"http://127.0.0.1:{port}"
+    base = f"http://127.0.0.1:{int(port)}"
+    # Never consult HTTP(S)_PROXY/ALL_PROXY or follow redirects away from this listener.
+    opener = urllib.request.build_opener(urllib.request.ProxyHandler({}), NoHealthRedirect())
     for route in ("/api/health/", "/"):
-        with urllib.request.urlopen(base + route, timeout=10) as response:
+        with opener.open(base + route, timeout=10) as response:
             if response.status != 200 or not response.read():
                 raise RuntimeError(f"Unhealthy {route}")
-    with urllib.request.urlopen(base + "/sitemap.xml", timeout=15) as response:
+    with opener.open(base + "/sitemap.xml", timeout=15) as response:
         if response.status != 200:
             raise RuntimeError("Sitemap HTTP status")
         # Read the entire response; ET rejects truncation, HTML and malformed XML.
@@ -99,10 +130,7 @@ def preflight(snapshot):
         raise RuntimeError("Root PM2 RPC socket missing; refusing daemon bootstrap")
     reject_other_pm2()
     apps = json.loads(subprocess.check_output(["pm2", "jlist"], text=True))
-    result = subprocess.run(["lsof", "-t", "-nP", "-iTCP:3003", "-sTCP:LISTEN"], capture_output=True, text=True)
-    if result.returncode not in (0, 1):
-        raise RuntimeError(result.stderr)
-    app = check_owner(apps, set(result.stdout.split()))
+    app = check_owner(apps, listener_pids(3003))
     if snapshot:
         env = app["pm2_env"]
         old = {"name": "titlo-site", "script": env["pm_exec_path"], "cwd": env["pm_cwd"],
@@ -119,8 +147,12 @@ if __name__ == "__main__":
     try:
         if sys.argv[1] == "health":
             health(int(sys.argv[2]))
-        else:
+        elif sys.argv[1] == "listener-pids":
+            print("\n".join(str(pid) for pid in sorted(listener_pids(sys.argv[2]))))
+        elif sys.argv[1] == "preflight":
             preflight(sys.argv[2] if len(sys.argv) > 2 else None)
+        else:
+            raise ValueError("Expected health, listener-pids or preflight")
     except Exception as error:
         print(f"Deployment check failed: {error}", file=sys.stderr)
         sys.exit(1)

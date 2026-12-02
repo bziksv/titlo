@@ -18,7 +18,7 @@ Datagon (:3001) и кабинеты не затрагиваются.
 sudo -i
 export PM2_HOME=/root/.pm2
 pm2 describe titlo-site
-lsof -nP -iTCP:3003 -sTCP:LISTEN
+ss -H -lntp 'sport = :3003'
 ```
 
 `ecosystem.config.cjs` запускает Node напрямую: `.next/standalone/server.js`, cwd —
@@ -83,7 +83,7 @@ ssh root@155.212.171.103 'bash /var/www/titlo_ru_usr/data/www/titlo.ru/scripts/d
 Не удаляйте активный release, предыдущий release и общий media-каталог.
 Сбой rollback выводится явно: проверьте root PM2, логи и сохранённый snapshot вручную.
 Деплой не защищает от ручного запуска второго PM2 в обход lock; не запускайте параллельно
-ручные start/resurrect. Проверки относятся к локальному VPS (Linux /proc, lsof, flock, Python 3).
+ручные start/resurrect. Проверки относятся к локальному VPS (Linux /proc, ss (iproute2), flock, Python 3).
 
 Временные probe/health-логи: внутри release. Путь успешного release печатается скриптом.
 Секреты и snapshot остаются root-only; не коммитьте и не раздавайте эти файлы.
@@ -137,3 +137,11 @@ Next-сборка проверяются при ручном запуске де
 curl --fail http://127.0.0.1:3003/api/health/
 BASE_URL=https://titlo.ru npm run smoke
 ```
+
+### Обнаружение listener и локальные HTTP-проверки
+
+Preflight и probe используют общий `python3 scripts/titlo-deploy-check.py listener-pids 3003`:
+`ss -H -lntp sport = :3003`, все `pid=` каждой строки. Пустой вывод, socket без PID
+или ошибка ss прерывают проверку; lsof не требуется (на VPS он давал ложный пустой результат).
+Health использует только loopback без HTTP_PROXY/HTTPS_PROXY/ALL_PROXY и запрещает
+редиректы: ответ другого хоста/порта не может подтвердить здоровье release.
