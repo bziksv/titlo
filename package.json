@@ -55,7 +55,9 @@
     "scrape:module-videos": "node scripts/scrape-module-videos.mjs",
     "docker:build": "docker compose build",
     "docker:up": "docker compose up --build -d",
-    "render:home-cards": "node scripts/render-home-device-cards.mjs"
+    "render:home-cards": "node scripts/render-home-device-cards.mjs",
+    "prepare:standalone": "node scripts/prepare-standalone.mjs",
+    "test:deploy": "node --test scripts/tests/titlo-deploy.test.mjs"
   },
   "dependencies": {
     "next": "^15.5.0",
