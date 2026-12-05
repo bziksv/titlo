@@ -265,6 +265,44 @@ export const NAP: GlossaryTerm = {
       ]
     },
     {
+      id: "audit",
+      title: "Как провести аудит NAP шаг за шагом",
+      tocLabel: "Аудит NAP",
+      blocks: [
+        {
+          type: "p",
+          text: "A NAP audit is a simple process: collect every place where the business is listed, compare the details and fix what does not match. Начните с одного источника правды — документа, где записаны официальное название компании, адрес и основной номер телефона в том виде, который вы готовы показывать клиентам. This is the one version that all other listings should follow. Дальше выпишите, где ещё встречаются эти данные: сайт, карты, каталоги, соцсети, платёжные страницы, маркетплейсы и сервисы отзывов."
+        },
+        {
+          type: "p",
+          text: "Step one — website. Check the contact page, the footer, the schema markup and the email signature: all contact details should be the same on every page. Step two — the main platforms. Open Google Business Profile, Яндекс Карты, 2ГИС and compare each field with your source of truth. Step three — directories and review sites that customers use to find services in your city. Update the information on every platform where the listing is still active, and mark duplicates for removal or merging. Duplicate listings are a common source of lost calls, because customers may see an old phone number or a closed address."
+        },
+        {
+          type: "p",
+          text: "Keep a simple spreadsheet: the platform, the link, the owner of the account, the current data, the date of the last update and the status. When customers write that they could not find you, the table shows where to look first. For a business with several locations, make a separate row for each location and a separate landing page on the website. A consistent record of contact details helps people trust the company, and local rankings depend on that trust as much as on links or content."
+        }
+      ]
+    },
+    {
+      id: "reytingi",
+      title: "Как согласованные данные связаны с рейтингом и отзывами",
+      tocLabel: "Рейтинг и отзывы",
+      blocks: [
+        {
+          type: "p",
+          text: "Consistency of business information is one of the signals that local search engines use to confirm that a company exists and works at the stated address. It does not replace other ranking factors: reviews, proximity, relevance of the category and the content of the website. But when these details conflict, the company may lose visibility in maps and local results, and customers may not trust the listing. Если в карточке одно название, а на сайте другое, пользователь сомневается, туда ли он пришёл."
+        },
+        {
+          type: "p",
+          text: "Reviews make the problem more visible. If a customer leaves a review on a profile with an old address or a duplicate listing, the rating is split between two cards, and neither looks as strong as it could. Поэтому при объединении дублей важно сначала выяснить, какая карточка основная, и только потом переносить информацию. Answer new reviews on every active platform, use the same business name in replies, and add a link to the correct page of the website when it is useful for the customer."
+        },
+        {
+          type: "p",
+          text: "Другой пример — смена телефона. Companies often change a phone number for call tracking and forget that the old number is still used in several directories. Если подмена номера нужна для аналитики, сохраните основной номер в карточках и на сайте, а динамический показывайте только там, где это допустимо правилами площадки. Проверяйте результат через месяц: ranking in local results changes slowly, and the effect of consistent data is usually seen after the platforms update their records."
+        }
+      ]
+    },
+    {
       id: "spros",
       title: "Что видно по спросу в Wordstat",
       tocLabel: "Спрос",
