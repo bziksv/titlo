@@ -174,6 +174,10 @@ export const NEURAL_MATCHING: GlossaryTerm = {
         {
           type: "p",
           text: "Если после обновления видимость изменилась, смотрите конкретные запросы и полезность страницы, а не ищите отдельный отчёт «neural matching» в инструментах вебмастера."
+        },
+        {
+          type: "p",
+          text: "Neural networks in this context are not a consumer product you train on your own site. The system looks at meaning: it can find a relevant page when the query uses different features of the same idea, and it can use patterns that a human reader would also recognize. Images and other resources may support the topic, but they do not replace a clear written process of explanation. Computer intelligence here is a matching layer, not a promise of visibility. Quality still depends on whether the latest useful answer is actually on the page. Building topical coverage — first the core definition, then related parts — helps people and gives the engine more to match. Just repeating one keyword will not lead the system to invent expertise that is not there. Each section should make the concept easier to understand, so a person and the matching layer can both see what the page is about."
         }
       ]
     },

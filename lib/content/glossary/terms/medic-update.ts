@@ -158,6 +158,10 @@ export const MEDIC_UPDATE: GlossaryTerm = {
         {
           type: "p",
           text: "How should a site prepare for later core updates? The same way this update was officially described. Improve the quality of the content, keep YMYL pages responsible, and watch rankings over time rather than chasing one news cycle. More helpful pages can recover; thin affiliate or rewritten medical text usually cannot be saved by a title tweak. A business site in health still needs expert review, even if the nickname Medic is already history."
+        },
+        {
+          type: "p",
+          text: "In August 2018 the update rolled out across search results worldwide. Owners asked what this does to rankings and whether a content strategy can improve recovery. Google’s public guidance did not publish a special medical checklist: work on high-quality pages, show who wrote the text, name the source of claims, and make the user experience better. Product pages and thin affiliate posts in health rarely got a free pass just because a brand was known online. Later write-ups tried to measure impact with ranking data; they can inform a review, but they are not an official scoring formula. If results dropped, first know which queries and URL types moved, then improve the written answer — not the nickname of the update. High expertise, clear authorship and pages that actually help the user still matter more than a slogan about Medic."
         }
       ]
     },
