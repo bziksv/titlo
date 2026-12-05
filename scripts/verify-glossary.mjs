@@ -341,6 +341,26 @@ const TERMS = {
   "vizit": ["monitoring-pozicii-sayta", "utm-metki", "audit-sajta"],
   "sokhranennaya-kopiya": ["proverka-indeksacii", "http-headers", "audit-sajta"],
 
+  "ags": ["proverka-indeksacii", "audit-sajta", "monitoring-pozicii-sayta"],
+  "ty-posledniy": ["analiz-teksta", "monitoring-pozicii-sayta", "audit-sajta"],
+  "filtr-za-klikdzheking": ["monitoring-pozicii-sayta", "audit-sajta", "proverka-indeksacii"],
+  "mobilegeddon": ["audit-sajta", "monitoring-pozicii-sayta", "proverka-indeksacii"],
+  "google-caffeine": ["proverka-indeksacii", "audit-sajta", "monitoring-pozicii-sayta"],
+  "google-pigeon": ["monitoring-pozicii-sayta", "audit-sajta", "proverka-indeksacii"],
+  "medic-update": ["monitoring-pozicii-sayta", "analiz-teksta", "audit-sajta"],
+  "google-dance": ["proverka-indeksacii", "monitoring-pozicii-sayta", "audit-sajta"],
+  "neural-matching": ["analiz-teksta", "monitoring-pozicii-sayta", "audit-sajta"],
+  "fred": ["audit-sajta", "analiz-teksta", "monitoring-pozicii-sayta"],
+  "google-florida": ["analiz-teksta", "audit-sajta", "monitoring-pozicii-sayta"],
+  "rel-ugc": ["otslezhivanie-ssylok", "audit-sajta"],
+  "breadcrumblist": ["audit-sajta", "proverka-indeksacii"],
+  "article-razmetka": ["analiz-teksta", "audit-sajta", "proverka-indeksacii"],
+  "localbusiness-razmetka": ["audit-sajta", "monitoring-pozicii-sayta", "proverka-indeksacii"],
+  "twitter-card": ["audit-sajta", "analiz-teksta"],
+  "bm25": ["analiz-teksta", "audit-sajta", "monitoring-pozicii-sayta"],
+  "ban": ["proverka-indeksacii", "monitoring-pozicii-sayta", "audit-sajta"],
+  "deduplication": ["audit-sajta", "proverka-indeksacii", "monitoring-pozicii-sayta"],
+  "neyroranzhirovanie": ["analiz-teksta", "monitoring-pozicii-sayta", "audit-sajta"],
 };
 
 
