@@ -560,6 +560,9 @@ const TERMS = {
   "ddos": ["monitoring-saytov", "audit-sajta", "proverka-indeksacii"],
   "podkast": ["sbor-semantiki", "analiz-teksta", "audit-sajta"],
   "dvukhfaktornaya-autentifikatsiya": ["monitoring-saytov", "audit-sajta", "http-headers"],
+  "portret-klienta": ["sbor-semantiki", "sbor-poiskovykh-podskazok", "klasterizatsiya-zaprosov"],
+  "smtp": ["zapisi-domena", "monitoring-saytov", "http-headers"],
+  "neyming": ["sbor-semantiki", "zapisi-domena", "otslezhivanie-sroka-registratsii-domenov"],
 };
 
 
