@@ -186,6 +186,90 @@ export const PRODUCT_REVIEWS_UPDATE: GlossaryTerm = {
       ]
     },
     {
+      "id": "reviews-vs-ratings",
+      "title": "Обзоры в поиске и отзывы в Google Shopping: в чём разница",
+      "tocLabel": "Обзоры и рейтинги",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Many people search for the product reviews update and land on pages about product ratings in Google Shopping. These are two different things. The reviews update is a ranking system for editorial content in Google Search: blog posts, buying guides and review articles written by a person who has used the product. Product ratings are the stars that a store or brand shows in Shopping ads and free listings; they come from customer reviews that a merchant sends to Google Merchant Center through a product reviews feed. The feed has its own format, its own policies and its own report in the Merchant Center account."
+        },
+        {
+          "type": "p",
+          "text": "Why does this matter for SEO? If a store owner sees a drop in organic traffic on review pages, there is no point in fixing the feed, uploading new data or changing the rating settings: the reviews system does not look at them. And if star ratings are missing in Shopping results, a better blog post will not help either. Keep the two tasks separate: one is about the quality of content on your website, the other is about structured data and the product reviews feed that you submit to Google."
+        },
+        {
+          "type": "table",
+          "caption": "Что путают с Product Reviews Update",
+          "head": [
+            "Понятие",
+            "Где работает",
+            "Что на него влияет"
+          ],
+          "rows": [
+            [
+              "Product reviews update / reviews system",
+              "органическая выдача Google Search",
+              "качество и глубина обзора, опыт автора"
+            ],
+            [
+              "Product ratings",
+              "Google Shopping, реклама и бесплатные листинги",
+              "отзывы покупателей в фиде Merchant Center"
+            ],
+            [
+              "Product reviews feed",
+              "аккаунт Google Merchant Center",
+              "формат фида, правила и проверка данных"
+            ],
+            [
+              "Review snippet",
+              "расширенный сниппет в выдаче",
+              "микроразметка Review и AggregateRating"
+            ],
+            [
+              "Helpful content system",
+              "вся выдача Google",
+              "общая полезность контента на сайте"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "checklist-english",
+      "title": "Чек-лист обзора в формулировках Google",
+      "tocLabel": "Чек-лист на английском",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Google Search Central has a guide called Write high quality reviews. It is the best place to learn what the reviews system looks for, and it is worth reading in the original. Below is a short summary of the questions from the guide, so that an SEO team, an editor or a content marketing manager can use them as a plan when creating or updating review content on a site."
+        },
+        {
+          "type": "ul",
+          "style": "check",
+          "items": [
+            "Evaluate the product from a user's perspective and show that you know the topic well",
+            "Provide evidence of your own experience: visuals, audio, video or links to your test data",
+            "Share quantitative measurements of how the product performs in different categories",
+            "Explain what sets a product apart from its competitors and from previous versions",
+            "Cover comparable products and explain which product is the best choice for which use",
+            "Discuss the benefits and drawbacks based on your own original research",
+            "Include links to more than one seller so that the reader can choose where to make a purchase",
+            "For a list of best products, give enough detail about each product, not a short generic blurb"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The guide also says that the focus should be on people, not on search engines. A review page that is generated from a template, has no real images and offers the same text as the brand site does not help the reader make a decision. Google's systems can detect this kind of content at scale. If a site has many such pages, it is better to keep only the reviews that add value, merge or remove the weak ones, and improve the best candidates first. Search Console data for clicks and impressions by page helps to plan this work."
+        },
+        {
+          "type": "p",
+          "text": "The update has an impact not only on affiliate sites. Stores with buying guides, media with product tests and brand blogs with comparisons are in the same results. All of them get the same advice: write about what you actually tested, show it, and keep the content up to date when new versions of the product come out."
+        }
+      ]
+    },
+    {
       id: "chem-ne-yavlyaetsya",
       title: "Чем Product Reviews Update не является",
       tocLabel: "Чем не является",

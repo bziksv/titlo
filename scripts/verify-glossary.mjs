@@ -396,6 +396,8 @@ const TERMS = {
   "shablony-meta-tegov": ["audit-sajta", "analiz-teksta", "monitoring-pozicii-sayta"],
   "struktura-teksta": ["analiz-teksta", "audit-sajta", "monitoring-pozicii-sayta"],
   "tselevoy-zapros": ["monitoring-pozicii-sayta", "analiz-teksta", "audit-sajta"],
+  "absolyutnaya-ssylka": ["audit-sajta", "otslezhivanie-ssylok", "monitoring-pozicii-sayta"],
+  "otnositelnaya-ssylka": ["audit-sajta", "proverka-indeksacii", "monitoring-pozicii-sayta"],
 };
 
 
