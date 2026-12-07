@@ -472,6 +472,9 @@ const TERMS = {
   "dashbord": ["monitoring-pozicii-sayta", "sbor-semantiki", "analiz-teksta"],
   "klikdzheking": ["analiz-teksta", "monitoring-pozicii-sayta", "proverna-sayta-na-sanctsii"],
   "virusnyy-marketing": ["sbor-semantiki", "monitoring-pozicii-sayta", "analiz-teksta"],
+  "sinonimy-zaprosa": ["sbor-poiskovykh-podskazok", "klasterizator-klyuchevykh-slov", "analiz-teksta"],
+  "avtorskiy-i-pechatnyy-list": ["podschet-dliny-teksta", "analiz-teksta", "analiz-relevantnosti"],
+  "engagement-rate": ["utm-metki", "kalkulyator-roi", "analiz-teksta"],
 };
 
 
