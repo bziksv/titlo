@@ -475,6 +475,14 @@ const TERMS = {
   "sinonimy-zaprosa": ["sbor-poiskovykh-podskazok", "klasterizator-klyuchevykh-slov", "analiz-teksta"],
   "avtorskiy-i-pechatnyy-list": ["podschet-dliny-teksta", "analiz-teksta", "analiz-relevantnosti"],
   "engagement-rate": ["utm-metki", "kalkulyator-roi", "analiz-teksta"],
+  "poiskovaya-sistema": ["sbor-semantiki", "monitoring-pozicii-sayta", "analiz-teksta"],
+  "kontekstnaya-reklama": ["sbor-semantiki", "analiz-teksta", "monitoring-pozicii-sayta"],
+  "mediynaya-reklama": ["sbor-semantiki", "analiz-teksta"],
+  "google-ads": ["sbor-semantiki", "analiz-teksta"],
+  "rsya": ["sbor-semantiki", "analiz-teksta"],
+  "vk-reklama": ["sbor-semantiki", "analiz-teksta"],
+  "yandeks-direkt": ["sbor-semantiki", "analiz-teksta"],
+  "seo-internet-magazina": ["sbor-semantiki", "analiz-teksta", "monitoring-pozicii-sayta"],
 };
 
 
