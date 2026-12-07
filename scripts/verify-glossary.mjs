@@ -381,6 +381,21 @@ const TERMS = {
   "spektr": ["monitoring-pozicii-sayta", "analiz-teksta", "audit-sajta"],
   "vidimost-po-yadru": ["monitoring-pozicii-sayta", "analiz-teksta", "proverka-indeksacii"],
   "agregator": ["audit-sajta", "proverka-indeksacii", "monitoring-pozicii-sayta", "analiz-teksta"],
+  "palekh": ["analiz-teksta", "monitoring-pozicii-sayta", "audit-sajta"],
+  "vega": ["monitoring-pozicii-sayta", "analiz-teksta", "audit-sajta"],
+  "bingbot": ["audit-sajta", "analiz-teksta", "monitoring-pozicii-sayta"],
+  "product-reviews-update": ["analiz-teksta", "monitoring-pozicii-sayta", "audit-sajta"],
+  "filtr-za-obman-polzovateley": ["audit-sajta", "monitoring-pozicii-sayta", "analiz-teksta"],
+  "ssylochnoe-ranzhirovanie": ["monitoring-pozicii-sayta", "audit-sajta", "analiz-teksta"],
+  "sch-zapros": ["monitoring-pozicii-sayta", "analiz-teksta", "audit-sajta"],
+  "vch-zapros": ["monitoring-pozicii-sayta", "analiz-teksta", "audit-sajta"],
+  "csr": ["audit-sajta", "analiz-teksta", "monitoring-pozicii-sayta"],
+  "trend-zaprosa": ["monitoring-pozicii-sayta", "analiz-teksta", "audit-sajta"],
+  "maska-zaprosa": ["monitoring-pozicii-sayta", "analiz-teksta", "audit-sajta"],
+  "teg-a-href": ["audit-sajta", "analiz-teksta", "monitoring-pozicii-sayta"],
+  "shablony-meta-tegov": ["audit-sajta", "analiz-teksta", "monitoring-pozicii-sayta"],
+  "struktura-teksta": ["analiz-teksta", "audit-sajta", "monitoring-pozicii-sayta"],
+  "tselevoy-zapros": ["monitoring-pozicii-sayta", "analiz-teksta", "audit-sajta"],
 };
 
 
