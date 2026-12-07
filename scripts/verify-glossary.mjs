@@ -455,6 +455,23 @@ const TERMS = {
   "kontent-marketing": ["sbor-semantiki", "analiz-teksta", "monitoring-pozicii-sayta"],
   "vneshnie-faktory": ["otslezhivanie-ssylok", "monitoring-pozicii-sayta", "audit-sajta"],
   "sbor-semantiki": ["sbor-poiskovykh-podskazok", "generator_slov", "klasterizator-klyuchevykh-slov", "analiz-relevantnosti"],
+  "top-3": ["monitoring-pozicii-sayta", "analiz-teksta", "audit-sajta"],
+  "seo-spetsialist": ["sbor-semantiki", "analiz-teksta", "audit-sajta", "monitoring-pozicii-sayta"],
+  "smo": ["analiz-teksta", "monitoring-pozicii-sayta", "audit-sajta"],
+  "smm": ["sbor-semantiki", "analiz-teksta", "monitoring-pozicii-sayta"],
+  "relevantnyy-url": ["sbor-semantiki", "monitoring-pozicii-sayta", "analiz-teksta"],
+  "kartinki-v-vydache": ["audit-sajta", "analiz-teksta", "monitoring-pozicii-sayta"],
+  "affilirovannost": ["monitoring-pozicii-sayta", "sbor-semantiki", "audit-sajta"],
+  "statichnaya-stranitsa": ["audit-sajta", "analiz-teksta", "monitoring-pozicii-sayta"],
+  "obfuskatsiya-koda": ["audit-sajta", "analiz-teksta", "monitoring-pozicii-sayta"],
+  "bezopasnost-sayta": ["audit-sajta", "monitoring-pozicii-sayta", "analiz-teksta"],
+  "operator-inurl-intitle": ["sbor-semantiki", "audit-sajta", "monitoring-pozicii-sayta"],
+  "brendovyy-vs-nebrendovyy-trafik": ["sbor-semantiki", "monitoring-pozicii-sayta", "analiz-teksta"],
+  "otchet-po-seo": ["monitoring-pozicii-sayta", "audit-sajta", "analiz-teksta", "sbor-semantiki"],
+  "cps-cpv": ["analiz-teksta", "sbor-semantiki", "monitoring-pozicii-sayta"],
+  "dashbord": ["monitoring-pozicii-sayta", "sbor-semantiki", "analiz-teksta"],
+  "klikdzheking": ["analiz-teksta", "monitoring-pozicii-sayta", "proverna-sayta-na-sanctsii"],
+  "virusnyy-marketing": ["sbor-semantiki", "monitoring-pozicii-sayta", "analiz-teksta"],
 };
 
 
