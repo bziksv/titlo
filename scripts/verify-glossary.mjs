@@ -437,6 +437,22 @@ const TERMS = {
   "mobile-friendly": ["audit-sajta", "analiz-teksta", "monitoring-pozicii-sayta"],
   "uskorenie-indeksatsii": ["audit-sajta", "analiz-teksta", "monitoring-pozicii-sayta"],
   "dublirovannyy-kontent": ["audit-sajta", "analiz-teksta", "klasterizatsiya"],
+  "freshness-system": ["analiz-teksta", "monitoring-pozicii-sayta", "audit-sajta"],
+  "knowledge-panel": ["audit-sajta", "monitoring-pozicii-sayta", "analiz-teksta"],
+  "oflayn-konversii": ["monitoring-pozicii-sayta", "analiz-teksta", "audit-sajta"],
+  "prompt-dlya-seo": ["analiz-teksta", "klasterizatsiya", "monitoring-pozicii-sayta"],
+  "veb-analitika": ["monitoring-pozicii-sayta", "analiz-teksta", "audit-sajta"],
+  "analiz-nishi": ["analiz-teksta", "klasterizatsiya", "monitoring-pozicii-sayta"],
+  "voronka-prodazh": ["klasterizatsiya", "analiz-teksta", "monitoring-pozicii-sayta"],
+  "filtr-za-nakrutku-pf": ["analiz-teksta", "monitoring-pozicii-sayta", "audit-sajta"],
+  "seo-dlya-marketpleysov": ["analiz-teksta", "sbor-semantiki", "monitoring-pozicii-sayta"],
+  "retargeting": ["analiz-teksta", "sbor-semantiki", "monitoring-pozicii-sayta"],
+  "kontent-plan": ["sbor-semantiki", "analiz-teksta", "monitoring-pozicii-sayta"],
+  "orm": ["monitoring-pozicii-sayta", "analiz-teksta", "sbor-semantiki"],
+  "seo-strategiya": ["sbor-semantiki", "analiz-teksta", "monitoring-pozicii-sayta"],
+  "sanktsii": ["analiz-teksta", "monitoring-pozicii-sayta", "audit-sajta"],
+  "cms": ["audit-sajta", "analiz-teksta", "monitoring-pozicii-sayta"],
+  "kontent-marketing": ["sbor-semantiki", "analiz-teksta", "monitoring-pozicii-sayta"],
 };
 
 
