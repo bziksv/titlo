@@ -453,6 +453,8 @@ const TERMS = {
   "sanktsii": ["analiz-teksta", "monitoring-pozicii-sayta", "audit-sajta"],
   "cms": ["audit-sajta", "analiz-teksta", "monitoring-pozicii-sayta"],
   "kontent-marketing": ["sbor-semantiki", "analiz-teksta", "monitoring-pozicii-sayta"],
+  "vneshnie-faktory": ["otslezhivanie-ssylok", "monitoring-pozicii-sayta", "audit-sajta"],
+  "sbor-semantiki": ["sbor-poiskovykh-podskazok", "generator_slov", "klasterizator-klyuchevykh-slov", "analiz-relevantnosti"],
 };
 
 

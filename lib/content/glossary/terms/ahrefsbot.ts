@@ -357,6 +357,36 @@ export const AHREFSBOT: GlossaryTerm = {
       ]
     },
     {
+      "id": "english-summary",
+      "title": "AhrefsBot in brief: summary for English-speaking teams",
+      "tocLabel": "Summary in English",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "AhrefsBot is a web crawler operated by Ahrefs, a company that builds tools for SEO and link analysis. The bot visits websites to collect pages and links, and the data it gathers is used to build the Ahrefs link index, the reports that site owners and marketers see in the tool, and the index of the Yep search engine. Ahrefs publishes details about the robot on its own website: how it identifies itself, which IP ranges it uses and how to control it. The robot follows robots.txt rules, so a website owner can allow it, limit it or stop it."
+        },
+        {
+          "type": "p",
+          "text": "How do you know that a request really comes from AhrefsBot? Check the user agent string in your server logs, then verify the IP address against the list that Ahrefs publishes, or use a reverse DNS lookup. Many security services such as Cloudflare treat AhrefsBot as a known, verified bot. Fake bots often use the same name, so the user agent alone is not enough to trust a visitor. If your logs show a large number of requests from addresses that are not on the list, you are dealing with a scraper, not with Ahrefs."
+        },
+        {
+          "type": "ul",
+          "style": "check",
+          "items": [
+            "To reduce the crawl rate, add a Crawl-delay rule for User-agent: AhrefsBot in robots.txt",
+            "To stop crawling of a section, add a Disallow rule for that path; to block the whole site, use Disallow: /",
+            "Changes in robots.txt are picked up on the next visit, so the effect is not instant",
+            "AhrefsSiteAudit is a different bot: it runs when a site owner starts an audit of their own website in Ahrefs",
+            "Blocking AhrefsBot does not affect Google or Yandex rankings; it only means your site data in Ahrefs reports will be less complete"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Should you block it? For most websites the answer is no: the crawl load is small, and the data helps you and other marketers see your backlinks and content. It makes sense to limit the bot when the server is weak, when the site is large and the logs show many hits per second, or when you do not want competitors to see your link profile in third-party tools. In that case, throttle first, monitor the logs for a few days, and block only if the load stays high."
+        }
+      ]
+    },
+    {
       id: "spros",
       title: "Что видно по спросу в Wordstat",
       tocLabel: "Спрос",

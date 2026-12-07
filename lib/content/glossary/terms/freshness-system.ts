@@ -312,6 +312,51 @@ export const FRESHNESS_SYSTEM: GlossaryTerm = {
       ]
     },
     {
+      "id": "english-summary",
+      "title": "Freshness system in brief: summary in English",
+      "tocLabel": "Summary in English",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Google's guide to its ranking systems says that it has various query deserves freshness systems, designed to show fresher content for queries where it would be expected. In other words, freshness is not a bonus that every new page gets. When a user searches for a topic that is in the news, a recurring event or a product that has just been released, the systems give more weight to recently published or updated pages. When the topic does not change over time, an older page with the best information can keep its ranking for years."
+        },
+        {
+          "type": "p",
+          "text": "How does Google know that a page is fresh? Search does not rely on one signal. The date a page was first seen by crawling, the date of a significant change in its content, the date shown on the page and in structured data, and the share of new documents in the results for the same topic can all be used. That is why simply changing the date in the title or in the article markup does not help: if the content has not changed, the page does not become more useful. Google explains that you should update a page when there is new information to add, and show the date when it really matters to the user."
+        },
+        {
+          "type": "ul",
+          "style": "check",
+          "items": [
+            "Check which of your topics are time-sensitive: news, prices, laws, software versions, sports and seasonal events",
+            "Refresh pages when facts change, and add the new data instead of rewriting old text",
+            "Keep the visible date and dateModified in structured data consistent with real changes",
+            "Use Search Console reports to see when impressions drop on pages that used to rank for fresh queries",
+            "Do not create a new URL for every small update; keep one page and maintain it"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Do not confuse the freshness system with data freshness in Google Analytics, Looker Studio or other reporting tools. There, freshness means how often a data source is refreshed and how long you need to wait before a report shows new data. It has nothing to do with search ranking. The same is true for the Google Discover feed: it also blends new content into results, but it serves recommendations by user interest, not answers to a search query."
+        }
+      ]
+    },
+    {
+      "id": "aktualizatsiya",
+      "title": "Как актуализировать устаревшие статьи",
+      "tocLabel": "Актуализация",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Устаревших материалов на сайте обычно больше, чем кажется. Статьи о налогах и нормативных требованиях теряют смысл после изменения закона, обзоры сервисов — после обновления интерфейса, подборки товаров для интернет-магазина — после смены ассортимента. Для продвижения полезно раз в несколько месяцев проходить по ключевым страницам категории и проверять фактические данные: цены, условия, ссылки на источники, названия документов и стандартов."
+        },
+        {
+          "type": "p",
+          "text": "Начинать стоит со страниц, где свежесть влияет на ответ: если человек ищет действующие условия или последний вариант документа, старый текст ему не поможет, даже если он хорошо написан. Обновление — это не только новая дата. Нужно заменить устаревшие факты, добавить реальные примеры и кейсы, проверить заголовки и описания на соответствие текущему содержанию. Если тема полностью изменилась, иногда честнее написать новый материал и настроить переход со старого."
+        }
+      ]
+    },
+    {
       id: "yandex",
       title: "А что у Яндекса",
       tocLabel: "Яндекс",
