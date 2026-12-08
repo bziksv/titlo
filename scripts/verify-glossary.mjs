@@ -612,6 +612,7 @@ const TERMS = {
   "ns-zapis": ["zapisi-domena", "monitoring-saytov", "otslezhivanie-sroka-registratsii-domenov"],
   "txt-zapis": ["zapisi-domena"],
   "cname": ["zapisi-domena", "monitoring-saytov"],
+  "ahrefs": ["otslezhivanie-ssylok", "monitoring-pozicii-sayta", "audit-sajta"],
 };
 
 
