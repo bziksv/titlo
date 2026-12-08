@@ -650,6 +650,7 @@ const TERMS = {
   "kraudfanding": ["sbor-semantiki", "utm-metki"],
   "sebestoimost": ["kalkulyator-roi", "monitoring-pozicii-sayta"],
   "samozanyatost": ["audit-sajta", "sbor-semantiki"],
+  "ebitda": ["kalkulyator-roi", "monitoring-pozicii-sayta"],
 };
 
 
