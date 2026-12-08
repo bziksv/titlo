@@ -615,6 +615,7 @@ const TERMS = {
   "ahrefs": ["otslezhivanie-ssylok", "monitoring-pozicii-sayta", "audit-sajta"],
   "semrush": ["sbor-semantiki", "monitoring-pozicii-sayta", "analiz-konkurentov"],
   "topvizor": ["monitoring-pozicii-sayta", "klasterizator-klyuchevykh-slov", "sbor-semantiki"],
+  "docker": ["monitoring-saytov", "http-headers"],
 };
 
 
