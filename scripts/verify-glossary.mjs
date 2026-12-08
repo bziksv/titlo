@@ -597,6 +597,7 @@ const TERMS = {
   "marzhinalnost": ["kalkulyator-roi", "utm-metki", "analiz-konkurentov"],
   "api": ["proverka-indeksacii", "http-headers", "monitoring-saytov"],
   "json": ["proverka-meta-tegov-online", "proverka-indeksacii", "audit-sajta"],
+  "freymvork": ["audit-sajta", "proverka-indeksacii", "monitoring-saytov"],
 };
 
 
