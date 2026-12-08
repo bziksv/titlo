@@ -600,6 +600,7 @@ const TERMS = {
   "freymvork": ["audit-sajta", "proverka-indeksacii", "monitoring-saytov"],
   "fishing": ["monitoring-saytov", "http-headers", "otslezhivanie-sroka-registratsii-domenov"],
   "kheshteg": ["sbor-poiskovykh-podskazok", "sbor-semantiki", "analiz-teksta"],
+  "big-data": ["analiz-konkurentov", "sbor-semantiki", "monitoring-pozicii-sayta"],
 };
 
 
