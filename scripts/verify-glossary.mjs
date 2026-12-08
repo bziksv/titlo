@@ -626,6 +626,7 @@ const TERMS = {
   "agile": ["monitoring-pozicii-sayta", "audit-sajta"],
   "scrum": ["audit-sajta", "monitoring-pozicii-sayta"],
   "git": ["audit-sajta", "monitoring-saytov"],
+  "sql": ["utm-metki", "monitoring-pozicii-sayta"],
 };
 
 
