@@ -578,6 +578,10 @@ const TERMS = {
   "khosting": ["monitoring-saytov", "zapisi-domena", "http-headers"],
   "ftp": ["monitoring-saytov", "http-headers", "zapisi-domena"],
   "vps": ["monitoring-saytov", "zapisi-domena", "http-headers"],
+  "ip-adres": ["zapisi-domena", "monitoring-saytov", "otslezhivanie-sroka-registratsii-domenov"],
+  "ux": ["audit-sajta", "tipy-saitov-v-vydache", "monitoring-saytov"],
+  "ui": ["audit-sajta", "proverka-meta-tegov-online", "monitoring-saytov"],
+  "brendbuk": ["proverka-meta-tegov-online", "analiz-teksta", "monitoring-saytov"],
 };
 
 
