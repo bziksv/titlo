@@ -652,6 +652,7 @@ const TERMS = {
   "samozanyatost": ["audit-sajta", "sbor-semantiki"],
   "ebitda": ["kalkulyator-roi", "monitoring-pozicii-sayta"],
   "nacenka": ["kalkulyator-roi", "analiz-konkurentov"],
+  "kholodnyy-zvonok": ["sbor-semantiki", "monitoring-pozicii-sayta"],
 };
 
 
