@@ -598,6 +598,7 @@ const TERMS = {
   "api": ["proverka-indeksacii", "http-headers", "monitoring-saytov"],
   "json": ["proverka-meta-tegov-online", "proverka-indeksacii", "audit-sajta"],
   "freymvork": ["audit-sajta", "proverka-indeksacii", "monitoring-saytov"],
+  "fishing": ["monitoring-saytov", "http-headers", "otslezhivanie-sroka-registratsii-domenov"],
 };
 
 
