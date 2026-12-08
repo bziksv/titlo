@@ -586,6 +586,9 @@ const TERMS = {
   "firmennyy-stil": ["proverka-meta-tegov-online", "audit-sajta", "monitoring-saytov"],
   "storitelling": ["analiz-teksta", "proverka-teksta-esenin", "podschet-dliny-teksta"],
   "marketpleys": ["tipy-saitov-v-vydache", "analiz-konkurentov", "monitoring-pozicii-sayta"],
+  "dropshipping": ["sbor-semantiki", "analiz-konkurentov", "monitoring-pozicii-sayta"],
+  "fulfilment": ["sbor-semantiki", "analiz-konkurentov", "monitoring-pozicii-sayta"],
+  "sku": ["proverka-meta-tegov-online", "audit-sajta", "proverka-indeksacii"],
 };
 
 
