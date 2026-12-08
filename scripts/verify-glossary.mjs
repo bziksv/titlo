@@ -589,6 +589,10 @@ const TERMS = {
   "dropshipping": ["sbor-semantiki", "analiz-konkurentov", "monitoring-pozicii-sayta"],
   "fulfilment": ["sbor-semantiki", "analiz-konkurentov", "monitoring-pozicii-sayta"],
   "sku": ["proverka-meta-tegov-online", "audit-sajta", "proverka-indeksacii"],
+  "merchandayzing": ["audit-sajta", "proverka-meta-tegov-online", "analiz-konkurentov"],
+  "ambassador-brenda": ["otslezhivanie-ssylok", "sbor-poiskovykh-podskazok", "monitoring-pozicii-sayta"],
+  "press-reliz": ["analiz-teksta", "proverka-teksta-esenin", "podschet-dliny-teksta"],
+  "infopovod": ["sbor-poiskovykh-podskazok", "analiz-teksta", "monitoring-pozicii-sayta"],
 };
 
 
