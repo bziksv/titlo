@@ -593,6 +593,7 @@ const TERMS = {
   "ambassador-brenda": ["otslezhivanie-ssylok", "sbor-poiskovykh-podskazok", "monitoring-pozicii-sayta"],
   "press-reliz": ["analiz-teksta", "proverka-teksta-esenin", "podschet-dliny-teksta"],
   "infopovod": ["sbor-poiskovykh-podskazok", "analiz-teksta", "monitoring-pozicii-sayta"],
+  "benchmarking": ["analiz-konkurentov", "analiz-relevantnosti", "monitoring-pozicii-sayta"],
 };
 
 
