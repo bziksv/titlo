@@ -601,6 +601,7 @@ const TERMS = {
   "fishing": ["monitoring-saytov", "http-headers", "otslezhivanie-sroka-registratsii-domenov"],
   "kheshteg": ["sbor-poiskovykh-podskazok", "sbor-semantiki", "analiz-teksta"],
   "big-data": ["analiz-konkurentov", "sbor-semantiki", "monitoring-pozicii-sayta"],
+  "brif": ["analiz-teksta", "sbor-semantiki", "analiz-konkurentov"],
 };
 
 
