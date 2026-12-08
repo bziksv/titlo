@@ -678,6 +678,7 @@ const TERMS = {
   "pentest": ["audit-sajta", "http-headers"],
   "blog": ["sbor-semantiki", "analiz-teksta"],
   "frilans": ["analiz-teksta", "audit-sajta"],
+  "keshbek": ["utm-metki", "kalkulyator-roi"],
 };
 
 
