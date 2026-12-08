@@ -646,6 +646,7 @@ const TERMS = {
   "parser": ["proverka-meta-tegov-online", "analiz-konkurentov"],
   "wysiwyg": ["proverka-meta-tegov-online", "analiz-teksta"],
   "erp": ["audit-sajta", "monitoring-saytov"],
+  "biznes-plan": ["sbor-semantiki", "analiz-konkurentov"],
 };
 
 
