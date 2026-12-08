@@ -602,6 +602,7 @@ const TERMS = {
   "kheshteg": ["sbor-poiskovykh-podskazok", "sbor-semantiki", "analiz-teksta"],
   "big-data": ["analiz-konkurentov", "sbor-semantiki", "monitoring-pozicii-sayta"],
   "brif": ["analiz-teksta", "sbor-semantiki", "analiz-konkurentov"],
+  "markirovka-reklamy": ["utm-metki", "otslezhivanie-ssylok", "monitoring-pozicii-sayta"],
 };
 
 
