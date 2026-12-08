@@ -628,6 +628,7 @@ const TERMS = {
   "git": ["audit-sajta", "monitoring-saytov"],
   "sql": ["utm-metki", "monitoring-pozicii-sayta"],
   "vpn": ["monitoring-pozicii-sayta", "http-headers"],
+  "qr-kod": ["utm-metki", "http-headers"],
 };
 
 
