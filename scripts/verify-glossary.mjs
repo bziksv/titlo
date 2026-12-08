@@ -596,6 +596,7 @@ const TERMS = {
   "benchmarking": ["analiz-konkurentov", "analiz-relevantnosti", "monitoring-pozicii-sayta"],
   "marzhinalnost": ["kalkulyator-roi", "utm-metki", "analiz-konkurentov"],
   "api": ["proverka-indeksacii", "http-headers", "monitoring-saytov"],
+  "json": ["proverka-meta-tegov-online", "proverka-indeksacii", "audit-sajta"],
 };
 
 
