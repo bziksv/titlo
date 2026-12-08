@@ -644,6 +644,7 @@ const TERMS = {
   "futer": ["audit-sajta", "proverka-indeksacii"],
   "google-adsense": ["audit-sajta", "analiz-teksta"],
   "parser": ["proverka-meta-tegov-online", "analiz-konkurentov"],
+  "wysiwyg": ["proverka-meta-tegov-online", "analiz-teksta"],
 };
 
 
