@@ -654,6 +654,7 @@ const TERMS = {
   "nacenka": ["kalkulyator-roi", "analiz-konkurentov"],
   "kholodnyy-zvonok": ["sbor-semantiki", "monitoring-pozicii-sayta"],
   "kommercheskoe-predlozhenie": ["analiz-teksta", "podschet-dliny-teksta"],
+  "skript-prodazh": ["analiz-teksta", "podschet-dliny-teksta"],
 };
 
 
