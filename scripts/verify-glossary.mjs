@@ -616,6 +616,7 @@ const TERMS = {
   "semrush": ["sbor-semantiki", "monitoring-pozicii-sayta", "analiz-konkurentov"],
   "topvizor": ["monitoring-pozicii-sayta", "klasterizator-klyuchevykh-slov", "sbor-semantiki"],
   "docker": ["monitoring-saytov", "http-headers"],
+  "bag": ["audit-sajta", "monitoring-saytov", "http-headers"],
 };
 
 
