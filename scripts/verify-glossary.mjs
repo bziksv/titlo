@@ -674,6 +674,7 @@ const TERMS = {
   "chestnyy-znak": ["sbor-semantiki", "analiz-teksta"],
   "devops": ["monitoring-saytov", "http-headers"],
   "sql-inektsiya": ["audit-sajta", "monitoring-saytov"],
+  "shifrovanie": ["http-headers", "audit-sajta"],
 };
 
 
