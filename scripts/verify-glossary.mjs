@@ -651,6 +651,7 @@ const TERMS = {
   "sebestoimost": ["kalkulyator-roi", "monitoring-pozicii-sayta"],
   "samozanyatost": ["audit-sajta", "sbor-semantiki"],
   "ebitda": ["kalkulyator-roi", "monitoring-pozicii-sayta"],
+  "nacenka": ["kalkulyator-roi", "analiz-konkurentov"],
 };
 
 
