@@ -665,6 +665,7 @@ const TERMS = {
   "power-bi": ["monitoring-pozicii-sayta", "kalkulyator-roi"],
   "nft": ["zapisi-domena", "http-headers"],
   "blokcheyn": ["zapisi-domena", "http-headers"],
+  "kriptovalyuta": ["zapisi-domena", "http-headers"],
 };
 
 
