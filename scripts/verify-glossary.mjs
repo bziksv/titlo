@@ -611,6 +611,7 @@ const TERMS = {
   "mx-zapis": ["zapisi-domena", "otslezhivanie-sroka-registratsii-domenov"],
   "ns-zapis": ["zapisi-domena", "monitoring-saytov", "otslezhivanie-sroka-registratsii-domenov"],
   "txt-zapis": ["zapisi-domena"],
+  "cname": ["zapisi-domena", "monitoring-saytov"],
 };
 
 
