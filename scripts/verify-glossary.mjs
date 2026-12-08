@@ -645,6 +645,7 @@ const TERMS = {
   "google-adsense": ["audit-sajta", "analiz-teksta"],
   "parser": ["proverka-meta-tegov-online", "analiz-konkurentov"],
   "wysiwyg": ["proverka-meta-tegov-online", "analiz-teksta"],
+  "erp": ["audit-sajta", "monitoring-saytov"],
 };
 
 
