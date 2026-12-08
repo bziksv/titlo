@@ -669,6 +669,7 @@ const TERMS = {
   "tiktok": ["http-headers", "zapisi-domena"],
   "oblachnye-tekhnologii": ["monitoring-saytov", "http-headers"],
   "internet-veshchey": ["monitoring-saytov", "http-headers"],
+  "telegram-kanal": ["utm-metki", "analiz-teksta"],
 };
 
 
