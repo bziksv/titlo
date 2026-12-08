@@ -648,6 +648,7 @@ const TERMS = {
   "erp": ["audit-sajta", "monitoring-saytov"],
   "biznes-plan": ["sbor-semantiki", "analiz-konkurentov"],
   "kraudfanding": ["sbor-semantiki", "utm-metki"],
+  "sebestoimost": ["kalkulyator-roi", "monitoring-pozicii-sayta"],
 };
 
 
