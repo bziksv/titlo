@@ -568,6 +568,12 @@ const TERMS = {
   "vebinar": ["sbor-semantiki", "analiz-teksta", "audit-sajta"],
   "internet-ekvayring": ["monitoring-saytov", "http-headers", "audit-sajta"],
   "dmarc": ["zapisi-domena", "otslezhivanie-sroka-registratsii-domenov", "monitoring-saytov"],
+  "css": ["audit-sajta", "monitoring-saytov", "proverka-meta-tegov-online"],
+  "javascript": ["audit-sajta", "proverka-indeksacii", "http-headers"],
+  "html": ["proverka-meta-tegov-online", "proverka-indeksacii", "analiz-teksta"],
+  "cookie": ["http-headers", "monitoring-saytov", "utm-metki"],
+  "xss": ["http-headers", "monitoring-saytov", "audit-sajta"],
+  "brutfors": ["monitoring-saytov", "http-headers", "audit-sajta"],
 };
 
 
