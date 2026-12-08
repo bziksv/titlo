@@ -670,6 +670,7 @@ const TERMS = {
   "oblachnye-tekhnologii": ["monitoring-saytov", "http-headers"],
   "internet-veshchey": ["monitoring-saytov", "http-headers"],
   "telegram-kanal": ["utm-metki", "analiz-teksta"],
+  "wildberries": ["sbor-semantiki", "analiz-teksta"],
 };
 
 
