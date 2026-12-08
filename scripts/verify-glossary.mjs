@@ -632,6 +632,7 @@ const TERMS = {
   "sla": ["monitoring-saytov", "http-headers"],
   "neyroset": ["analiz-teksta", "analiz-relevantnosti"],
   "chatgpt": ["analiz-teksta", "analiz-relevantnosti"],
+  "mashinnoe-obuchenie": ["monitoring-pozicii-sayta", "analiz-relevantnosti"],
 };
 
 
