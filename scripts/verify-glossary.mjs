@@ -582,6 +582,10 @@ const TERMS = {
   "ux": ["audit-sajta", "tipy-saitov-v-vydache", "monitoring-saytov"],
   "ui": ["audit-sajta", "proverka-meta-tegov-online", "monitoring-saytov"],
   "brendbuk": ["proverka-meta-tegov-online", "analiz-teksta", "monitoring-saytov"],
+  "swot-analiz": ["analiz-konkurentov", "analiz-relevantnosti", "sbor-semantiki"],
+  "firmennyy-stil": ["proverka-meta-tegov-online", "audit-sajta", "monitoring-saytov"],
+  "storitelling": ["analiz-teksta", "proverka-teksta-esenin", "podschet-dliny-teksta"],
+  "marketpleys": ["tipy-saitov-v-vydache", "analiz-konkurentov", "monitoring-pozicii-sayta"],
 };
 
 
