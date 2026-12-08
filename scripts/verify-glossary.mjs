@@ -594,6 +594,7 @@ const TERMS = {
   "press-reliz": ["analiz-teksta", "proverka-teksta-esenin", "podschet-dliny-teksta"],
   "infopovod": ["sbor-poiskovykh-podskazok", "analiz-teksta", "monitoring-pozicii-sayta"],
   "benchmarking": ["analiz-konkurentov", "analiz-relevantnosti", "monitoring-pozicii-sayta"],
+  "marzhinalnost": ["kalkulyator-roi", "utm-metki", "analiz-konkurentov"],
 };
 
 
