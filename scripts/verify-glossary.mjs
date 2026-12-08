@@ -633,6 +633,7 @@ const TERMS = {
   "neyroset": ["analiz-teksta", "analiz-relevantnosti"],
   "chatgpt": ["analiz-teksta", "analiz-relevantnosti"],
   "mashinnoe-obuchenie": ["monitoring-pozicii-sayta", "analiz-relevantnosti"],
+  "iskusstvennyy-intellekt": ["analiz-relevantnosti", "audit-sajta"],
 };
 
 
