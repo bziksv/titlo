@@ -637,6 +637,7 @@ const TERMS = {
   "wordpress": ["audit-sajta", "proverka-meta-tegov-online"],
   "tilda": ["audit-sajta", "proverka-meta-tegov-online"],
   "startap": ["sbor-semantiki", "analiz-konkurentov"],
+  "rebrending": ["monitoring-pozicii-sayta", "http-headers"],
 };
 
 
