@@ -658,6 +658,7 @@ const TERMS = {
   "onbording": ["audit-sajta", "monitoring-saytov"],
   "autsorsing": ["monitoring-pozicii-sayta", "audit-sajta"],
   "kanban": ["audit-sajta", "monitoring-pozicii-sayta"],
+  "prompt": ["analiz-teksta", "analiz-relevantnosti"],
 };
 
 
