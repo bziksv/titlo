@@ -623,6 +623,7 @@ const TERMS = {
   "kpi": ["monitoring-pozicii-sayta", "kalkulyator-roi"],
   "mvp": ["sbor-semantiki", "analiz-konkurentov"],
   "b2c": ["sbor-semantiki", "monitoring-pozicii-sayta", "audit-sajta"],
+  "agile": ["monitoring-pozicii-sayta", "audit-sajta"],
 };
 
 
