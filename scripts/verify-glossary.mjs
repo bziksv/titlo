@@ -673,6 +673,7 @@ const TERMS = {
   "wildberries": ["sbor-semantiki", "analiz-teksta"],
   "chestnyy-znak": ["sbor-semantiki", "analiz-teksta"],
   "devops": ["monitoring-saytov", "http-headers"],
+  "sql-inektsiya": ["audit-sajta", "monitoring-saytov"],
 };
 
 
