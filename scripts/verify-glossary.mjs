@@ -636,6 +636,7 @@ const TERMS = {
   "iskusstvennyy-intellekt": ["analiz-relevantnosti", "audit-sajta"],
   "wordpress": ["audit-sajta", "proverka-meta-tegov-online"],
   "tilda": ["audit-sajta", "proverka-meta-tegov-online"],
+  "startap": ["sbor-semantiki", "analiz-konkurentov"],
 };
 
 
