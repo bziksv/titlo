@@ -630,6 +630,7 @@ const TERMS = {
   "vpn": ["monitoring-pozicii-sayta", "http-headers"],
   "qr-kod": ["utm-metki", "http-headers"],
   "sla": ["monitoring-saytov", "http-headers"],
+  "neyroset": ["analiz-teksta", "analiz-relevantnosti"],
 };
 
 
