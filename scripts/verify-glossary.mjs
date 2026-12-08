@@ -660,6 +660,7 @@ const TERMS = {
   "kanban": ["audit-sajta", "monitoring-pozicii-sayta"],
   "prompt": ["analiz-teksta", "analiz-relevantnosti"],
   "dipfeyk": ["monitoring-saytov", "zapisi-domena"],
+  "no-code": ["audit-sajta", "proverka-indeksacii"],
 };
 
 
