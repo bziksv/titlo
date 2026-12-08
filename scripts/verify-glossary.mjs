@@ -603,6 +603,7 @@ const TERMS = {
   "big-data": ["analiz-konkurentov", "sbor-semantiki", "monitoring-pozicii-sayta"],
   "brif": ["analiz-teksta", "sbor-semantiki", "analiz-konkurentov"],
   "markirovka-reklamy": ["utm-metki", "otslezhivanie-ssylok", "monitoring-pozicii-sayta"],
+  "slogan": ["analiz-teksta", "proverka-teksta-esenin", "podschet-dliny-teksta"],
 };
 
 
