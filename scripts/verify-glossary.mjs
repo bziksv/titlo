@@ -653,6 +653,7 @@ const TERMS = {
   "ebitda": ["kalkulyator-roi", "monitoring-pozicii-sayta"],
   "nacenka": ["kalkulyator-roi", "analiz-konkurentov"],
   "kholodnyy-zvonok": ["sbor-semantiki", "monitoring-pozicii-sayta"],
+  "kommercheskoe-predlozhenie": ["analiz-teksta", "podschet-dliny-teksta"],
 };
 
 
