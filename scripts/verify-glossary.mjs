@@ -621,6 +621,7 @@ const TERMS = {
   "okr": ["monitoring-pozicii-sayta", "kalkulyator-roi"],
   "arpu": ["kalkulyator-roi"],
   "kpi": ["monitoring-pozicii-sayta", "kalkulyator-roi"],
+  "mvp": ["sbor-semantiki", "analiz-konkurentov"],
 };
 
 
