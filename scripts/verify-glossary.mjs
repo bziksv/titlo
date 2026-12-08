@@ -607,6 +607,7 @@ const TERMS = {
   "konkurentnoe-preimushchestvo": ["analiz-konkurentov", "tipy-saitov-v-vydache", "sbor-semantiki"],
   "internet-marketing": ["sbor-semantiki", "monitoring-pozicii-sayta", "audit-sajta"],
   "a-zapis": ["zapisi-domena", "monitoring-saytov", "http-headers"],
+  "kopirayting": ["analiz-teksta", "analiz-relevantnosti", "sbor-semantiki"],
 };
 
 
