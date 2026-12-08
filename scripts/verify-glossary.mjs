@@ -640,6 +640,7 @@ const TERMS = {
   "rebrending": ["monitoring-pozicii-sayta", "http-headers"],
   "tochka-bezubytochnosti": ["kalkulyator-roi", "utm-metki"],
   "franshiza": ["kalkulyator-roi", "analiz-konkurentov"],
+  "biznes-model": ["kalkulyator-roi", "analiz-konkurentov"],
 };
 
 
