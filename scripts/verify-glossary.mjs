@@ -574,6 +574,10 @@ const TERMS = {
   "cookie": ["http-headers", "monitoring-saytov", "utm-metki"],
   "xss": ["http-headers", "monitoring-saytov", "audit-sajta"],
   "brutfors": ["monitoring-saytov", "http-headers", "audit-sajta"],
+  "kapcha": ["monitoring-saytov", "audit-sajta", "proverka-indeksacii"],
+  "khosting": ["monitoring-saytov", "zapisi-domena", "http-headers"],
+  "ftp": ["monitoring-saytov", "http-headers", "zapisi-domena"],
+  "vps": ["monitoring-saytov", "zapisi-domena", "http-headers"],
 };
 
 
