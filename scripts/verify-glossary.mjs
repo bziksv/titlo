@@ -604,6 +604,7 @@ const TERMS = {
   "brif": ["analiz-teksta", "sbor-semantiki", "analiz-konkurentov"],
   "markirovka-reklamy": ["utm-metki", "otslezhivanie-ssylok", "monitoring-pozicii-sayta"],
   "slogan": ["analiz-teksta", "proverka-teksta-esenin", "podschet-dliny-teksta"],
+  "konkurentnoe-preimushchestvo": ["analiz-konkurentov", "tipy-saitov-v-vydache", "sbor-semantiki"],
 };
 
 
