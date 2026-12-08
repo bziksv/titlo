@@ -613,6 +613,7 @@ const TERMS = {
   "txt-zapis": ["zapisi-domena"],
   "cname": ["zapisi-domena", "monitoring-saytov"],
   "ahrefs": ["otslezhivanie-ssylok", "monitoring-pozicii-sayta", "audit-sajta"],
+  "semrush": ["sbor-semantiki", "monitoring-pozicii-sayta", "analiz-konkurentov"],
 };
 
 
