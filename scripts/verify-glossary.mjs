@@ -672,6 +672,7 @@ const TERMS = {
   "telegram-kanal": ["utm-metki", "analiz-teksta"],
   "wildberries": ["sbor-semantiki", "analiz-teksta"],
   "chestnyy-znak": ["sbor-semantiki", "analiz-teksta"],
+  "devops": ["monitoring-saytov", "http-headers"],
 };
 
 
