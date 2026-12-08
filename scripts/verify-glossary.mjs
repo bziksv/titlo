@@ -642,6 +642,7 @@ const TERMS = {
   "franshiza": ["kalkulyator-roi", "analiz-konkurentov"],
   "biznes-model": ["kalkulyator-roi", "analiz-konkurentov"],
   "futer": ["audit-sajta", "proverka-indeksacii"],
+  "google-adsense": ["audit-sajta", "analiz-teksta"],
 };
 
 
