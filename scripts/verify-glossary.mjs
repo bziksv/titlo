@@ -624,6 +624,7 @@ const TERMS = {
   "mvp": ["sbor-semantiki", "analiz-konkurentov"],
   "b2c": ["sbor-semantiki", "monitoring-pozicii-sayta", "audit-sajta"],
   "agile": ["monitoring-pozicii-sayta", "audit-sajta"],
+  "scrum": ["audit-sajta", "monitoring-pozicii-sayta"],
 };
 
 
