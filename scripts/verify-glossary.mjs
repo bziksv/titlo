@@ -656,6 +656,7 @@ const TERMS = {
   "kommercheskoe-predlozhenie": ["analiz-teksta", "podschet-dliny-teksta"],
   "skript-prodazh": ["analiz-teksta", "podschet-dliny-teksta"],
   "onbording": ["audit-sajta", "monitoring-saytov"],
+  "autsorsing": ["monitoring-pozicii-sayta", "audit-sajta"],
 };
 
 
