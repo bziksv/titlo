@@ -676,6 +676,7 @@ const TERMS = {
   "sql-inektsiya": ["audit-sajta", "monitoring-saytov"],
   "shifrovanie": ["http-headers", "audit-sajta"],
   "pentest": ["audit-sajta", "http-headers"],
+  "blog": ["sbor-semantiki", "analiz-teksta"],
 };
 
 
