@@ -643,6 +643,7 @@ const TERMS = {
   "biznes-model": ["kalkulyator-roi", "analiz-konkurentov"],
   "futer": ["audit-sajta", "proverka-indeksacii"],
   "google-adsense": ["audit-sajta", "analiz-teksta"],
+  "parser": ["proverka-meta-tegov-online", "analiz-konkurentov"],
 };
 
 
