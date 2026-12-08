@@ -595,6 +595,7 @@ const TERMS = {
   "infopovod": ["sbor-poiskovykh-podskazok", "analiz-teksta", "monitoring-pozicii-sayta"],
   "benchmarking": ["analiz-konkurentov", "analiz-relevantnosti", "monitoring-pozicii-sayta"],
   "marzhinalnost": ["kalkulyator-roi", "utm-metki", "analiz-konkurentov"],
+  "api": ["proverka-indeksacii", "http-headers", "monitoring-saytov"],
 };
 
 
