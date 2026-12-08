@@ -647,6 +647,7 @@ const TERMS = {
   "wysiwyg": ["proverka-meta-tegov-online", "analiz-teksta"],
   "erp": ["audit-sajta", "monitoring-saytov"],
   "biznes-plan": ["sbor-semantiki", "analiz-konkurentov"],
+  "kraudfanding": ["sbor-semantiki", "utm-metki"],
 };
 
 
