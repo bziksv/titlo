@@ -667,6 +667,7 @@ const TERMS = {
   "blokcheyn": ["zapisi-domena", "http-headers"],
   "kriptovalyuta": ["zapisi-domena", "http-headers"],
   "tiktok": ["http-headers", "zapisi-domena"],
+  "oblachnye-tekhnologii": ["monitoring-saytov", "http-headers"],
 };
 
 
