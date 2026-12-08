@@ -666,6 +666,7 @@ const TERMS = {
   "nft": ["zapisi-domena", "http-headers"],
   "blokcheyn": ["zapisi-domena", "http-headers"],
   "kriptovalyuta": ["zapisi-domena", "http-headers"],
+  "tiktok": ["http-headers", "zapisi-domena"],
 };
 
 
