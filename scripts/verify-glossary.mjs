@@ -610,6 +610,7 @@ const TERMS = {
   "kopirayting": ["analiz-teksta", "analiz-relevantnosti", "sbor-semantiki"],
   "mx-zapis": ["zapisi-domena", "otslezhivanie-sroka-registratsii-domenov"],
   "ns-zapis": ["zapisi-domena", "monitoring-saytov", "otslezhivanie-sroka-registratsii-domenov"],
+  "txt-zapis": ["zapisi-domena"],
 };
 
 
