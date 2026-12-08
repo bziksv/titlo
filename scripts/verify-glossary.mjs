@@ -634,6 +634,7 @@ const TERMS = {
   "chatgpt": ["analiz-teksta", "analiz-relevantnosti"],
   "mashinnoe-obuchenie": ["monitoring-pozicii-sayta", "analiz-relevantnosti"],
   "iskusstvennyy-intellekt": ["analiz-relevantnosti", "audit-sajta"],
+  "wordpress": ["audit-sajta", "proverka-meta-tegov-online"],
 };
 
 
