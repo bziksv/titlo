@@ -617,6 +617,7 @@ const TERMS = {
   "topvizor": ["monitoring-pozicii-sayta", "klasterizator-klyuchevykh-slov", "sbor-semantiki"],
   "docker": ["monitoring-saytov", "http-headers"],
   "bag": ["audit-sajta", "monitoring-saytov", "http-headers"],
+  "b2b": ["sbor-semantiki", "monitoring-pozicii-sayta", "analiz-konkurentov"],
 };
 
 
