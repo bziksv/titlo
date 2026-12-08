@@ -639,6 +639,7 @@ const TERMS = {
   "startap": ["sbor-semantiki", "analiz-konkurentov"],
   "rebrending": ["monitoring-pozicii-sayta", "http-headers"],
   "tochka-bezubytochnosti": ["kalkulyator-roi", "utm-metki"],
+  "franshiza": ["kalkulyator-roi", "analiz-konkurentov"],
 };
 
 
