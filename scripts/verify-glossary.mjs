@@ -635,6 +635,7 @@ const TERMS = {
   "mashinnoe-obuchenie": ["monitoring-pozicii-sayta", "analiz-relevantnosti"],
   "iskusstvennyy-intellekt": ["analiz-relevantnosti", "audit-sajta"],
   "wordpress": ["audit-sajta", "proverka-meta-tegov-online"],
+  "tilda": ["audit-sajta", "proverka-meta-tegov-online"],
 };
 
 
