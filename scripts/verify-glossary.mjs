@@ -614,6 +614,7 @@ const TERMS = {
   "cname": ["zapisi-domena", "monitoring-saytov"],
   "ahrefs": ["otslezhivanie-ssylok", "monitoring-pozicii-sayta", "audit-sajta"],
   "semrush": ["sbor-semantiki", "monitoring-pozicii-sayta", "analiz-konkurentov"],
+  "topvizor": ["monitoring-pozicii-sayta", "klasterizator-klyuchevykh-slov", "sbor-semantiki"],
 };
 
 
