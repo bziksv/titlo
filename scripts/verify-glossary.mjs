@@ -661,6 +661,7 @@ const TERMS = {
   "prompt": ["analiz-teksta", "analiz-relevantnosti"],
   "dipfeyk": ["monitoring-saytov", "zapisi-domena"],
   "no-code": ["audit-sajta", "proverka-indeksacii"],
+  "figma": ["audit-sajta", "proverka-meta-tegov-online"],
 };
 
 
