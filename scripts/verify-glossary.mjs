@@ -631,6 +631,7 @@ const TERMS = {
   "qr-kod": ["utm-metki", "http-headers"],
   "sla": ["monitoring-saytov", "http-headers"],
   "neyroset": ["analiz-teksta", "analiz-relevantnosti"],
+  "chatgpt": ["analiz-teksta", "analiz-relevantnosti"],
 };
 
 
