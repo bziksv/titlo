@@ -606,6 +606,7 @@ const TERMS = {
   "slogan": ["analiz-teksta", "proverka-teksta-esenin", "podschet-dliny-teksta"],
   "konkurentnoe-preimushchestvo": ["analiz-konkurentov", "tipy-saitov-v-vydache", "sbor-semantiki"],
   "internet-marketing": ["sbor-semantiki", "monitoring-pozicii-sayta", "audit-sajta"],
+  "a-zapis": ["zapisi-domena", "monitoring-saytov", "http-headers"],
 };
 
 
