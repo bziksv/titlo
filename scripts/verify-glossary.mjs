@@ -563,6 +563,11 @@ const TERMS = {
   "portret-klienta": ["sbor-semantiki", "sbor-poiskovykh-podskazok", "klasterizatsiya-zaprosov"],
   "smtp": ["zapisi-domena", "monitoring-saytov", "http-headers"],
   "neyming": ["sbor-semantiki", "zapisi-domena", "otslezhivanie-sroka-registratsii-domenov"],
+  "sotsialnoe-dokazatelstvo": ["proverka-meta-tegov-online", "tipy-saitov-v-vydache", "audit-sajta"],
+  "baza-dannykh": ["monitoring-saytov", "audit-sajta", "proverka-indeksacii"],
+  "vebinar": ["sbor-semantiki", "analiz-teksta", "audit-sajta"],
+  "internet-ekvayring": ["monitoring-saytov", "http-headers", "audit-sajta"],
+  "dmarc": ["zapisi-domena", "otslezhivanie-sroka-registratsii-domenov", "monitoring-saytov"],
 };
 
 
