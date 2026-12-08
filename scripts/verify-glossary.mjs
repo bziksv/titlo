@@ -675,6 +675,7 @@ const TERMS = {
   "devops": ["monitoring-saytov", "http-headers"],
   "sql-inektsiya": ["audit-sajta", "monitoring-saytov"],
   "shifrovanie": ["http-headers", "audit-sajta"],
+  "pentest": ["audit-sajta", "http-headers"],
 };
 
 
