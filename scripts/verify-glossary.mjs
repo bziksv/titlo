@@ -680,6 +680,7 @@ const TERMS = {
   "frilans": ["analiz-teksta", "audit-sajta"],
   "keshbek": ["utm-metki", "kalkulyator-roi"],
   "python": ["sbor-semantiki", "klasterizator-klyuchevykh-slov"],
+  "mem": ["analiz-teksta", "sbor-poiskovykh-podskazok"],
 };
 
 
