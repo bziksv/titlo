@@ -620,6 +620,7 @@ const TERMS = {
   "b2b": ["sbor-semantiki", "monitoring-pozicii-sayta", "analiz-konkurentov"],
   "okr": ["monitoring-pozicii-sayta", "kalkulyator-roi"],
   "arpu": ["kalkulyator-roi"],
+  "kpi": ["monitoring-pozicii-sayta", "kalkulyator-roi"],
 };
 
 
