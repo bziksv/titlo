@@ -659,6 +659,7 @@ const TERMS = {
   "autsorsing": ["monitoring-pozicii-sayta", "audit-sajta"],
   "kanban": ["audit-sajta", "monitoring-pozicii-sayta"],
   "prompt": ["analiz-teksta", "analiz-relevantnosti"],
+  "dipfeyk": ["monitoring-saytov", "zapisi-domena"],
 };
 
 
