@@ -679,6 +679,7 @@ const TERMS = {
   "blog": ["sbor-semantiki", "analiz-teksta"],
   "frilans": ["analiz-teksta", "audit-sajta"],
   "keshbek": ["utm-metki", "kalkulyator-roi"],
+  "python": ["sbor-semantiki", "klasterizator-klyuchevykh-slov"],
 };
 
 
