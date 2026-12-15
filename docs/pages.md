@@ -7,7 +7,7 @@
 | Путь | Статус |
 |------|--------|
 | `/` | ✅ |
-| `/about/`, `/contact/`, `/tarify/`, `/services/`, `/faq/` | ✅ фаза 2 |
+| `/about/`, `/contact/`, `/tarify/`, `/services/`, `/faq/` | ✅ фаза 2; `/contact/` — без формы, карточки + карта (2026-12) |
 | 18 модулей, 30 новостей | ✅ |
 | `/analiz-relevantnosti/` | ✅ эталон #1 — [module-landing-relevance.md](./examples/module-landing-relevance.md) |
 | `/monitoring-pozicii-sayta/` | ✅ v2 «Центр управления» — [module-landing-monitoring-v2.md](./examples/module-landing-monitoring-v2.md); в меню |

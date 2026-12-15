@@ -1,11 +1,11 @@
 # Деплой cabinet.titlo.ru (Laravel, FastPanel s3)
 
-**VPS:** `155.212.171.103` (**FastPanel**).  
+**VPS:** `155.212.171.103` (**s3**, FastPanel).  
 **Путь к коду:** `/var/www/cabinet_titl_usr/data/www/cabinet.titlo.ru`  
 **Git:** [github.com/bziksv/cabinet.titlo](https://github.com/bziksv/cabinet.titlo)  
 **БД:** пока `178.250.157.140` — [cabinet-servers.md](./cabinet-servers.md)
 
-Маркетинг **titlo.ru** (Next, PM2 :3003) — [titlo-deploy.md](./titlo-deploy.md).
+Маркетинг **titlo.ru** вынесен на **другой** VPS (**s5**, `185.23.82.233`) — [titlo-deploy.md](./titlo-deploy.md). Кабинет на s3 с витриной не делит машину.
 
 ---
 

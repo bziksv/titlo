@@ -2,13 +2,13 @@
 
 ## Домены
 
-| Домен | Назначение | Стек |
-|-------|------------|------|
-| **titlo.ru** (маркетинг, целевой) | Визитка, новости, демо | Next.js, PM2 `:3003` — [titlo-deploy.md](./titlo-deploy.md) |
-| **cabinet.titlo.ru** (кабинет, целевой) | Модули, API, аккаунты | Laravel — деплой позже |
+| Домен | Назначение | Стек / где |
+|-------|------------|------------|
+| **titlo.ru** (маркетинг, целевой) | Визитка, новости, демо | Next.js, PM2 `:3003` на **s5** (`185.23.82.233`) — [titlo-deploy.md](./titlo-deploy.md) |
+| **cabinet.titlo.ru** (кабинет, целевой) | Модули, API, аккаунты | Laravel на **s3** (`155.212.171.103`) — [cabinet-titlo-deploy.md](./cabinet-titlo-deploy.md) |
 | **datagon.ru** (маркетинг, переходный) | Будет снят после cutover | Next.js `:3001` |
 | **lk.redbox.su** | Кабинет legacy (**прод**, БД) | Laravel на `178.250.157.140` |
-| **cabinet.datagon.ru** | Кабинет переходный, `:3002` | Laravel — [cabinet-servers.md](./cabinet-servers.md) |
+| **cabinet.datagon.ru** | Кабинет переходный, `:3002` | Laravel на **s3** — [cabinet-servers.md](./cabinet-servers.md) |
 
 ## Потоки
 

@@ -22,22 +22,32 @@
 
 Маркетинг **datagon.ru** (Next) в `.env` пока указывает API на **lk.redbox.su** — см. [api-lk.md](./api-lk.md). После cutover кабинета — сменить на `https://cabinet.datagon.ru`.
 
+**Витрина titlo.ru** с декабря 2026 на отдельном VPS **s5** (`185.23.82.233`), не на s3 — [titlo-deploy.md](./titlo-deploy.md).  
+**cabinet.titlo.ru** остаётся на **s3** — [cabinet-titlo-deploy.md](./cabinet-titlo-deploy.md).
+
 ## Схема (переходный период)
 
 ```text
-datagon.ru (Next, 155.212.x / datagon.ru VPS)
+titlo.ru (Next, s5 185.23.82.233) — PM2 :3003
+    └─ BFF /api/* ──► cabinet.titlo.ru / lk (Laravel)
+
+datagon.ru (Next, legacy) — :3001
     └─ BFF /api/* ──► lk.redbox.su (Laravel, 178.250.157.140) ──► MySQL на 178.250.157.140
 
-cabinet.datagon.ru (Laravel, 155.212.171.103) — :3002 за nginx
+cabinet.datagon.ru (Laravel, s3 155.212.171.103) — :3002 за nginx
     └─ .env DB_HOST ──► 178.250.157.140 (удалённая БД, пока не мигрировали)
+
+cabinet.titlo.ru (Laravel, s3) — FastPanel PHP-FPM
 ```
 
-**Порты на одном VPS (не путать):**
+**Порты (не путать машины):**
 
-| Сервис | Домен | Порт |
-|--------|--------|------|
-| Маркетинг Next | datagon.ru | **3001** — [deploy.md](./deploy.md) |
-| Кабинет Laravel | cabinet.datagon.ru | **3002** |
+| Сервис | Домен | VPS | Порт |
+|--------|--------|-----|------|
+| Витрина Next | titlo.ru | **s5** | **3003** — [titlo-deploy.md](./titlo-deploy.md) |
+| Маркетинг legacy | datagon.ru | свой | **3001** — [deploy.md](./deploy.md) |
+| Кабинет Laravel | cabinet.datagon.ru | **s3** | **3002** |
+| Кабинет titlo | cabinet.titlo.ru | **s3** | FastPanel / PHP-FPM |
 
 Проверка на сервере `155.212.171.103`:
 

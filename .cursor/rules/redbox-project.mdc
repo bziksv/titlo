@@ -5,7 +5,7 @@ alwaysApply: true
 
 # Датагон (datagon.ru) — общие правила
 
-Локальная папка: **`datagon.ru`**. Прод-домен: **datagon.ru** (Next **:3001**). Кабинет: прод **lk.redbox.su**; **cabinet.datagon.ru** на `155.212.171.103`, порт **:3002**, БД на `178.250.157.140` — `docs/cabinet-servers.md`.
+Локальная папка: **`datagon.ru`**. Прод-витрина **titlo.ru** — Next **:3003** на **s5** (`185.23.82.233`) — `docs/titlo-deploy.md`. Legacy **datagon.ru** — Next **:3001**. Кабинет: прод **lk.redbox.su**; **cabinet.datagon.ru** / **cabinet.titlo.ru** на **s3** `155.212.171.103`, БД на `178.250.157.140` — `docs/cabinet-servers.md`.
 
 ## Перед работой
 

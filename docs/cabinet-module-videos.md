@@ -6,7 +6,7 @@
 
 ## Хранение (не в git)
 
-Каталог на VPS витрины (~1 ГБ):
+Каталог на VPS витрины **s5** (~1 ГБ):
 
 ```
 /var/www/titlo_ru_usr/data/www/titlo.ru/public/media/module-videos/
@@ -17,12 +17,12 @@
 
 Локально: `cabinet.titlo.ru/public/media/module-videos/` (или симлинк `titlo.ru/public/media/module-videos` → туда же). На прод кабинета **не** rsync’ить.
 
-Заливка на витрину:
+Заливка на витрину (SSH `titlo-new` → s5 / Tailscale):
 
 ```bash
 rsync -av --progress \
   /Users/stanislav/Documents/projects/cabinet.titlo.ru/public/media/module-videos/ \
-  root@155.212.171.103:/var/www/titlo_ru_usr/data/www/titlo.ru/public/media/module-videos/
+  titlo-new:/var/www/titlo_ru_usr/data/www/titlo.ru/public/media/module-videos/
 ```
 
 nginx витрины: `location /media/` → alias на этот каталог (см. [titlo-deploy.md](./titlo-deploy.md)).

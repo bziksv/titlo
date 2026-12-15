@@ -1,10 +1,21 @@
 # Деплой titlo.ru (маркетинг)
 
-VPS: `155.212.171.103`. Репозиторий: [bziksv/titlo](https://github.com/bziksv/titlo).
-Рабочий checkout и общие ресурсы: `/var/www/titlo_ru_usr/data/www/titlo.ru`.
-Прод: **titlo-site, :3003, только root PM2, PM2_HOME=/root/.pm2**.
-Существующий процесс root сохраняет роль владельца: миграции на другого пользователя нет.
+**Целевой VPS (s5):** публичный `185.23.82.233`, LAN `192.168.3.99`, Tailscale `100.83.114.26`.  
+SSH с Mac: `ssh titlo-new` (ключ `~/.ssh/id_ed25519_titlo_185`; порт 22 на публичный IP закрыт — только LAN/Tailscale).  
+**Прежний VPS (s3):** `155.212.171.103` — до cutover DNS ещё может отдавать старую витрину.
+
+Репозиторий: [bziksv/titlo](https://github.com/bziksv/titlo).  
+Рабочий checkout и общие ресурсы: `/var/www/titlo_ru_usr/data/www/titlo.ru`.  
+Прод-процесс: **titlo-site, :3003, только root PM2, PM2_HOME=/root/.pm2**.  
+Существующий процесс root сохраняет роль владельца: миграции на другого пользователя нет.  
 Datagon (:3001) и кабинеты не затрагиваются.
+
+### Bootstrap на s5 (2026-12-15)
+
+Первый выкат: Node 20 + PM2, clone `d188ccd`, `.env.local` + `public/media/module-videos` (~923 MB),  
+release в `/var/www/titlo-releases/`, nginx FastPanel → `127.0.0.1:3003` и `location /media/`.  
+SSL в FastPanel пока не выпущен (`/var/www/httpd-cert/` пуст) — после DNS cutover выпустить LE в панели.  
+Дальше обновления — штатным `scripts/deploy-titlo.sh <sha>` (preflight уже проходит).
 
 ## Почему изменён запуск
 
@@ -52,7 +63,8 @@ bash scripts/deploy-titlo.sh <40-character-commit-sha>
 Можно вызвать тот же серверный скрипт с Mac:
 
 ```bash
-ssh root@155.212.171.103 'bash /var/www/titlo_ru_usr/data/www/titlo.ru/scripts/deploy-titlo.sh <40-character-commit-sha>'
+ssh titlo-new 'bash /var/www/titlo_ru_usr/data/www/titlo.ru/scripts/deploy-titlo.sh <40-character-commit-sha>'
+# (до cutover на старом VPS ещё можно: ssh root@155.212.171.103 '…')
 ```
 
 Скрипт:

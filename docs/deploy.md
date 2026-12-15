@@ -74,7 +74,7 @@ BASE_URL=http://localhost:3001 npm run compare:sitemap
 
 Репозиторий: [github.com/bziksv/site_seo_datagon](https://github.com/bziksv/site_seo_datagon).
 
-**titlo.ru** (целевой маркетинг): [titlo-deploy.md](./titlo-deploy.md), git [bziksv/titlo](https://github.com/bziksv/titlo).
+**titlo.ru** (целевой маркетинг, VPS **s5** `185.23.82.233`): [titlo-deploy.md](./titlo-deploy.md), git [bziksv/titlo](https://github.com/bziksv/titlo).
 
 Репозиторий legacy **datagon.ru**: [github.com/bziksv/site_seo_datagon](https://github.com/bziksv/site_seo_datagon).
 

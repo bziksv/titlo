@@ -23,7 +23,7 @@
 | Пункт | Live | Next | Вердикт |
 |-------|------|------|---------|
 | **Аналитика (Метрика/GA)** | В Kraken JS: **ym(54591493)** | `components/Analytics.tsx` — после согласия cookies; webvisor off по умолчанию | ✅ Метрика; GA опционально |
-| **Форма на контактах** | Форма Bitrix **«Задать вопрос»** | `ContactForm` + `POST /api/contact/` (lk / webhook / dev) | ✅ |
+| **Форма на контактах** | Форма Bitrix **«Задать вопрос»** | UI формы убран (2026-12); контакты/реквизиты открытым текстом. API `POST /api/contact/` сохранён | ✅ |
 | **Картинки в новостях** | Превью `data-src` на `/news/` | `public/news/assets/` + `npm run scrape:news` | ✅ (2 статьи без превью — файлы 404 на [redbox.su](https://redbox.su), карточка без фото) |
 | **Тело новостей** | YouTube iframe в статьях | `blocks[]` (p / img / embed) + `NewsArticle` | ✅ |
 | **Демо на лендингах** | YouTube на 14 из 18 модулей | `module-videos.generated.ts` + `npm run scrape:module-videos` | ✅ |

@@ -1,8 +1,11 @@
-# API формы «Задать вопрос» (lk.redbox.su)
+# API формы «Задать вопрос» (lk / SMTP)
 
-Marketing-сайт шлёт заявки через BFF: `POST /api/contact/`.
+> **UI:** с 2026-12 на `/contact/` формы нет — только открытые контакты и реквизиты.  
+> Endpoint `POST /api/contact/` и `ContactForm` оставлены на случай возврата формы.
 
-**По умолчанию (если задан SMTP):** письмо на `info@datagon.ru` и `sv6@list.ru` через nodemailer.
+Marketing-сайт (если форма подключена) шлёт заявки через BFF: `POST /api/contact/`.
+
+**По умолчанию (если задан SMTP):** письмо на `info@titlo.ru` и `sv6@list.ru` через nodemailer.
 
 **Запасные каналы:** `POST {LK_API_BASE_URL}/api/public/contact`, затем `CONTACT_WEBHOOK_URL`.
 

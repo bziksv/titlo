@@ -8,7 +8,7 @@
 
 ## Репозиторий
 
-**titlo.ru (маркетинг, целевой):** [github.com/bziksv/titlo](https://github.com/bziksv/titlo) — деплой [docs/titlo-deploy.md](docs/titlo-deploy.md), локально `npm run dev:titlo` → :3003.
+**titlo.ru (маркетинг, целевой):** [github.com/bziksv/titlo](https://github.com/bziksv/titlo) — прод на **s5** (`185.23.82.233`), деплой [docs/titlo-deploy.md](docs/titlo-deploy.md), локально `npm run dev:titlo` → :3003.
 
 **datagon.ru (legacy):** [github.com/bziksv/site_seo_datagon](https://github.com/bziksv/site_seo_datagon) — `npm run dev` → :3001.
 

@@ -1,6 +1,6 @@
 # AGENTS.md — Датагон (datagon.ru)
 
-Репозиторий маркетинга в папке **`datagon.ru`**: **titlo.ru** → [bziksv/titlo](https://github.com/bziksv/titlo) (локально `:3003`, `npm run dev:titlo`); legacy datagon.ru → [site_seo_datagon](https://github.com/bziksv/site_seo_datagon) (`:3001`). Кабинет → [bziksv/cabinet.datagon.ru](https://github.com/bziksv/cabinet.datagon.ru) (позже `cabinet.titlo.ru`) — [docs/cabinet-servers.md](./docs/cabinet-servers.md).
+Репозиторий маркетинга в папке **`datagon.ru`**: **titlo.ru** → [bziksv/titlo](https://github.com/bziksv/titlo) (локально `:3003`, `npm run dev:titlo`; **прод s5** `185.23.82.233` — [docs/titlo-deploy.md](./docs/titlo-deploy.md)); legacy datagon.ru → [site_seo_datagon](https://github.com/bziksv/site_seo_datagon) (`:3001`). Кабинет → [bziksv/cabinet.datagon.ru](https://github.com/bziksv/cabinet.datagon.ru) / [cabinet.titlo](https://github.com/bziksv/cabinet.titlo) на **s3** — [docs/cabinet-servers.md](./docs/cabinet-servers.md).
 
 ## Обязательно перед задачей
 
