@@ -901,6 +901,22 @@ const TERMS = {
   "marketingovaya-avtomatizatsiya": ["monitoring-pozicii-sayta", "analiz-relevantnosti", "audit-sajta"],
   "reklamnyy-kreativ": ["audit-sajta", "analiz-relevantnosti", "monitoring-pozicii-sayta"],
   "rezervnoe-kopirovanie": ["audit-sajta", "monitoring-pozicii-sayta", "analiz-relevantnosti"],
+  "kriticheskiy-css": ["audit-sajta", "http-headers"],
+  "pervyy-ekran": ["analiz-relevantnosti", "monitoring-pozicii-sayta"],
+  "shapka-sayta": ["audit-sajta", "monitoring-pozicii-sayta"],
+  "oformlenie-zakaza": ["audit-sajta", "proverka-indeksacii"],
+  "podpisochnaya-model": ["monitoring-pozicii-sayta", "analiz-relevantnosti"],
+  "otkryvaemost-pisem": ["analiz-teksta", "analiz-relevantnosti"],
+  "dostavlyaemost-pisem": ["audit-sajta", "http-headers"],
+  "neyromarketing": ["analiz-relevantnosti", "analiz-teksta"],
+  "partizanskiy-marketing": ["monitoring-pozicii-sayta", "analiz-relevantnosti"],
+  "marketing-miks": ["analiz-relevantnosti", "monitoring-pozicii-sayta"],
+  "parsing-podskazok": ["analiz-relevantnosti", "udalenie-dublikatov"],
+  "esenin": ["proverka-teksta-esenin", "analiz-teksta", "analiz-relevantnosti"],
+  "veb-dizayner": ["audit-sajta", "monitoring-pozicii-sayta"],
+  "server-prilozheniy": ["http-headers", "audit-sajta"],
+  "vektornaya-baza-dannykh": ["analiz-relevantnosti", "analiz-teksta"],
+  "ipv4": ["http-headers", "audit-sajta"],
 };
 
 
