@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { BLOG_ARTICLES, BLOG_PATH, blogArticlePath } from "@/lib/content/blog";
 import { GLOSSARY_PATH, GLOSSARY_TERMS, glossaryTermPath } from "@/lib/content/glossary";
 import { getAllLegalPdfSlugs } from "@/lib/content/legal-pdfs";
 import { getPublicModuleSlugs } from "@/lib/content/modules";
@@ -69,5 +70,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
   ];
 
-  return [...staticPages, ...modules, ...glossary, ...legal, ...news];
+  const blog = [
+    { url: `${BASE}${BLOG_PATH}`, lastModified: now, changeFrequency: "weekly" as const, priority: 0.7 },
+    ...BLOG_ARTICLES.map((a) => ({
+      url: `${BASE}${blogArticlePath(a.slug)}`,
+      lastModified: new Date(`${a.updatedAt}T00:00:00+03:00`),
+      changeFrequency: "monthly" as const,
+      priority: 0.6,
+    })),
+  ];
+
+  return [...staticPages, ...modules, ...glossary, ...blog, ...legal, ...news];
 }

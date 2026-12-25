@@ -10,6 +10,7 @@ import { LK_URL, NAV_COMPANY, NAV_MODULES, SITE } from "@/lib/site";
 const COMPANY_ICONS: Record<string, string> = {
   "/about/": "🏢",
   "/news/": "📰",
+  "/blog/": "✍️",
 };
 
 const menuLinkClass =

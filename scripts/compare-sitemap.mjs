@@ -11,7 +11,6 @@ const LEGACY_REDIRECT = new Map([
   ["/catalog/", "/services/"],
   ["/search/", "/"],
   ["/main/", "/"],
-  ["/blog/", "/news/"],
   ["/action/", "/news/"],
 ]);
 

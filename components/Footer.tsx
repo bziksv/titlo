@@ -36,6 +36,9 @@ export function Footer() {
           <Link href="/slovar/" className="hover:text-white">
             SEO-словарь
           </Link>
+          <Link href="/blog/" className="hover:text-white">
+            Блог
+          </Link>
           {LEGAL_NAV.map((link) => (
             <Link key={link.href} href={link.href} className="hover:text-white">
               {link.label}

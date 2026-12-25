@@ -30,6 +30,7 @@ export type NavLink = { href: string; label: string; badge?: string };
 export const NAV_COMPANY: NavLink[] = [
   { href: "/about/", label: "О компании" },
   { href: "/news/", label: "Новости" },
+  { href: "/blog/", label: "Блог" },
 ];
 
 /** Только публичные URL модулей; *-v1 / *-v2 / *-v3 в меню нет */

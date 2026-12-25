@@ -31,8 +31,6 @@ const nextConfig: NextConfig = {
       { source: "/catalog/", destination: "/services/", permanent: true },
       { source: "/cart", destination: "/", permanent: true },
       { source: "/cart/", destination: "/", permanent: true },
-      { source: "/blog", destination: "/news/", permanent: true },
-      { source: "/blog/", destination: "/news/", permanent: true },
       { source: "/action", destination: "/news/", permanent: true },
       { source: "/action/", destination: "/news/", permanent: true },
       { source: "/search", destination: "/", permanent: true },

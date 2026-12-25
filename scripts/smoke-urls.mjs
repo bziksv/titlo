@@ -18,6 +18,7 @@ const CORE_200 = [
   "/services/",
   "/faq/",
   "/news/",
+  "/blog/",
   "/news/istoriya-kompanii/",
   "/sitemap.xml",
   "/robots.txt",
@@ -33,7 +34,6 @@ const CORE_200 = [
 const REDIRECTS = [
   { path: "/main/", expect: "/" },
   { path: "/catalog/", expect: "/services/" },
-  { path: "/blog/", expect: "/news/" },
   { path: "/cart/", expect: "/" },
   { path: "/search/", expect: "/" },
   { path: "/404.php", expect: "/" },
