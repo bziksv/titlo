@@ -68,6 +68,14 @@ export type BlogArticle = {
   /** ISO-дата YYYY-MM-DD */
   updatedAt: string;
   readingTimeMin: number;
+  /**
+   * Уникальная тематическая обложка статьи: /images/blog/<slug>/cover.webp (16:9).
+   * Обязательна для каждой статьи; одна и та же обложка не используется в двух статьях
+   * (проверка уникальности — assertUniqueBlogCovers в ./index.ts).
+   */
+  coverImage: string;
+  /** alt обложки: короткое тематическое описание изображения */
+  coverAlt: string;
   mainQuery: string;
   /** анонс: карточка на /blog/ и вводный блок статьи */
   lead: string;

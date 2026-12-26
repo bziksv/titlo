@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 
@@ -13,6 +14,8 @@ export type BlogCardData = {
   publishedAt: string;
   publishedLabel: string;
   readingTimeMin: number;
+  coverImage: string;
+  coverAlt: string;
 };
 
 export type BlogFilterCategory = { id: string; label: string; count: number };
@@ -59,11 +62,22 @@ export function BlogArticleGrid({ articles, categories }: { articles: BlogCardDa
       ) : null}
 
       <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {shown.map((a) => (
+        {shown.map((a, index) => (
           <article
             key={a.slug}
-            className="group relative flex h-full flex-col rounded-2xl border border-slate-200/80 bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:border-brand-200 hover:shadow-lg"
+            className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-sm transition hover:-translate-y-0.5 hover:border-brand-200 hover:shadow-lg"
           >
+            <div className="relative aspect-[16/9] w-full overflow-hidden bg-slate-100">
+              <Image
+                src={a.coverImage}
+                alt={a.coverAlt}
+                fill
+                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                className="object-cover transition duration-300 group-hover:scale-[1.03]"
+                priority={index < 3}
+              />
+            </div>
+            <div className="flex flex-1 flex-col p-6">
             <div className="flex items-start justify-between gap-3">
               <span className="rounded-full bg-brand-50 px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-wide text-brand-700">
                 {a.category}
@@ -83,6 +97,7 @@ export function BlogArticleGrid({ articles, categories }: { articles: BlogCardDa
               <span className="inline-flex items-center gap-1 text-sm font-semibold text-brand-600">
                 Читать гайд <span aria-hidden>→</span>
               </span>
+            </div>
             </div>
           </article>
         ))}

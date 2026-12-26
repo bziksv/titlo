@@ -64,6 +64,7 @@ export function BlogArticleJsonLd({ article }: { article: BlogArticle }) {
             name: article.title,
             description: article.seoDescription,
             url,
+            image: `https://titlo.ru${article.coverImage}`,
             inLanguage: "ru-RU",
             articleSection: article.category,
             keywords: article.mainQuery,

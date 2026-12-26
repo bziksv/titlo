@@ -36,6 +36,8 @@ export default function BlogHubPage() {
     publishedAt: a.publishedAt,
     publishedLabel: formatBlogDate(a.publishedAt),
     readingTimeMin: a.readingTimeMin,
+    coverImage: a.coverImage,
+    coverAlt: a.coverAlt,
   }));
 
   return (

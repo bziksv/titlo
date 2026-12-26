@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BlogBlocks } from "@/components/blog/BlogBlocks";
@@ -33,6 +34,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const article = getBlogArticleBySlug(slug);
   if (!article) return {};
   const canonical = canonicalMetadata(blogArticlePath(article.slug), { imageAlt: article.h1 });
+  const coverUrl = `https://titlo.ru${article.coverImage}`;
+  const coverImages = [{ url: coverUrl, width: 1280, height: 720, alt: article.coverAlt }];
   return {
     title: article.seoTitle,
     description: article.seoDescription,
@@ -42,6 +45,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       type: "article",
       publishedTime: article.publishedAt,
       modifiedTime: article.updatedAt,
+      images: coverImages,
+    },
+    twitter: {
+      card: "summary_large_image",
+      images: coverImages,
     },
   };
 }
@@ -145,6 +153,17 @@ export default async function BlogArticlePage({ params }: Props) {
                 <RichText text={article.lead} />
               </p>
             </div>
+
+            <figure className="relative mt-6 aspect-[16/9] w-full overflow-hidden rounded-2xl border border-slate-200/80 bg-slate-100 shadow-sm">
+              <Image
+                src={article.coverImage}
+                alt={article.coverAlt}
+                fill
+                priority
+                sizes="(max-width: 1024px) 100vw, 840px"
+                className="object-cover"
+              />
+            </figure>
 
             <div className="mt-6">
               <GlossaryTocMobile items={toc} />

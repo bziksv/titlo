@@ -15,6 +15,26 @@ export const BLOG_ARTICLES: readonly BlogArticle[] = [
   KAK_SOBRAT_SEMANTICHESKOE_YADRO,
 ];
 
+/**
+ * У каждой статьи блога своя обложка: путь по соглашению /images/blog/<slug>/cover.webp,
+ * без повторов между статьями, и непустой alt. Выполняется при загрузке модуля (сборка).
+ */
+export function assertUniqueBlogCovers(articles: readonly BlogArticle[] = BLOG_ARTICLES): void {
+  const seen = new Map<string, string>();
+  for (const a of articles) {
+    const expected = `/images/blog/${a.slug}/cover.webp`;
+    if (a.coverImage !== expected) {
+      throw new Error(`Блог ${a.slug}: coverImage должен быть ${expected}, получено «${a.coverImage}»`);
+    }
+    if (!a.coverAlt?.trim()) throw new Error(`Блог ${a.slug}: пустой coverAlt`);
+    const prev = seen.get(a.coverImage);
+    if (prev) throw new Error(`Блог: обложка ${a.coverImage} повторяется у ${prev} и ${a.slug}`);
+    seen.set(a.coverImage, a.slug);
+  }
+}
+
+assertUniqueBlogCovers();
+
 export function blogArticlePath(slug: string): string {
   return `${BLOG_PATH}${slug}/`;
 }
