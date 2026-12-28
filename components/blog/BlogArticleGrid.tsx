@@ -89,8 +89,8 @@ export function BlogArticleGrid({ articles, categories }: { articles: BlogCardDa
                 {a.title}
               </Link>
             </h3>
-            <p className="mt-2 flex-1 text-sm leading-relaxed text-slate-600">{a.lead}</p>
-            <div className="mt-5 flex items-center justify-between gap-3">
+            <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-slate-600">{a.lead}</p>
+            <div className="mt-auto flex items-center justify-between gap-3 pt-5">
               <time dateTime={a.publishedAt} className="text-xs text-slate-500">
                 {a.publishedLabel}
               </time>
