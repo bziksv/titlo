@@ -4,6 +4,7 @@ import type { BlogArticle } from "./types";
 
 // Статьи блога регистрируются здесь: импорт + запись в BLOG_ARTICLES.
 import { KAK_SOBRAT_SEMANTICHESKOE_YADRO } from "./articles/kak-sobrat-semanticheskoe-yadro";
+import { SOFT_HARD_MIDDLE_KLASTERIZATSIYA } from "./articles/soft-hard-middle-klasterizatsiya";
 
 export type * from "./types";
 
@@ -13,6 +14,7 @@ export const BLOG_NAME = "Блог";
 /** Опубликованные статьи блога (порядок — порядок вывода на /blog/). */
 export const BLOG_ARTICLES: readonly BlogArticle[] = [
   KAK_SOBRAT_SEMANTICHESKOE_YADRO,
+  SOFT_HARD_MIDDLE_KLASTERIZATSIYA,
 ];
 
 /**
