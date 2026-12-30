@@ -17,6 +17,7 @@ import { WORDSTAT_API } from "./articles/wordstat-api";
 import { WORDSTAT_ASSISTANT } from "./articles/wordstat-assistant";
 import { API_YANDEKS_METRIKI } from "./articles/api-yandeks-metriki";
 import { IP_ADRES_SAYTA_PO_DOMENU } from "./articles/ip-adres-sayta-po-domenu";
+import { KAK_PODKLYUCHIT_CDN_K_SAYTU } from "./articles/kak-podklyuchit-cdn-k-saytu";
 
 export type * from "./types";
 
@@ -39,6 +40,7 @@ export const BLOG_ARTICLES: readonly BlogArticle[] = [
   WORDSTAT_ASSISTANT,
   API_YANDEKS_METRIKI,
   IP_ADRES_SAYTA_PO_DOMENU,
+  KAK_PODKLYUCHIT_CDN_K_SAYTU,
 ];
 
 /**
