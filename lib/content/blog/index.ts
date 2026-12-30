@@ -15,6 +15,7 @@ import { ROBOTS_TXT_DLYA_WORDPRESS_I_TILDY } from "./articles/robots-txt-dlya-wo
 import { KAK_OTKRYT_II_BOTOV_V_ROBOTS_TXT } from "./articles/kak-otkryt-ii-botov-v-robots-txt";
 import { WORDSTAT_API } from "./articles/wordstat-api";
 import { WORDSTAT_ASSISTANT } from "./articles/wordstat-assistant";
+import { API_YANDEKS_METRIKI } from "./articles/api-yandeks-metriki";
 
 export type * from "./types";
 
@@ -35,6 +36,7 @@ export const BLOG_ARTICLES: readonly BlogArticle[] = [
   KAK_OTKRYT_II_BOTOV_V_ROBOTS_TXT,
   WORDSTAT_API,
   WORDSTAT_ASSISTANT,
+  API_YANDEKS_METRIKI,
 ];
 
 /**
