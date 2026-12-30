@@ -16,6 +16,7 @@ import { KAK_OTKRYT_II_BOTOV_V_ROBOTS_TXT } from "./articles/kak-otkryt-ii-botov
 import { WORDSTAT_API } from "./articles/wordstat-api";
 import { WORDSTAT_ASSISTANT } from "./articles/wordstat-assistant";
 import { API_YANDEKS_METRIKI } from "./articles/api-yandeks-metriki";
+import { IP_ADRES_SAYTA_PO_DOMENU } from "./articles/ip-adres-sayta-po-domenu";
 
 export type * from "./types";
 
@@ -37,6 +38,7 @@ export const BLOG_ARTICLES: readonly BlogArticle[] = [
   WORDSTAT_API,
   WORDSTAT_ASSISTANT,
   API_YANDEKS_METRIKI,
+  IP_ADRES_SAYTA_PO_DOMENU,
 ];
 
 /**
