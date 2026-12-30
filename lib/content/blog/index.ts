@@ -20,6 +20,7 @@ import { IP_ADRES_SAYTA_PO_DOMENU } from "./articles/ip-adres-sayta-po-domenu";
 import { KAK_PODKLYUCHIT_CDN_K_SAYTU } from "./articles/kak-podklyuchit-cdn-k-saytu";
 import { TOVARNYY_FID_YANDEKS } from "./articles/tovarnyy-fid-yandeks";
 import { KIRILLICHESKIY_DOMEN_V_PUNYCODE } from "./articles/kirillicheskiy-domen-v-punycode";
+import { POCHTA_NA_KIRILLICHESKOM_DOMENE } from "./articles/pochta-na-kirillicheskom-domene";
 
 export type * from "./types";
 
@@ -45,6 +46,7 @@ export const BLOG_ARTICLES: readonly BlogArticle[] = [
   KAK_PODKLYUCHIT_CDN_K_SAYTU,
   TOVARNYY_FID_YANDEKS,
   KIRILLICHESKIY_DOMEN_V_PUNYCODE,
+  POCHTA_NA_KIRILLICHESKOM_DOMENE,
 ];
 
 /**
