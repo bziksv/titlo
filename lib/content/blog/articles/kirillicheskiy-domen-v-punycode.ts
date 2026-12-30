@@ -34,7 +34,7 @@ export const KIRILLICHESKIY_DOMEN_V_PUNYCODE: BlogArticle = {
         },
         {
           "type": "p",
-          "text": "Преобразовать домен локально можно в Python 3 на Windows, Linux или macOS. Выполните в терминале команду python3 -c \"print('учебнаясыроварня.рф'.encode('idna').decode())\", и она выведет тот же результат."
+          "text": "Преобразовать домен локально можно в Python 3 на Windows, Linux или macOS. Выполните в терминале команду python3 -c \"print('учебнаясыроварня.рф'.encode('idna').decode())\", и она выведет тот же результат. В Windows вместо python3 введите py."
         }
       ]
     },
