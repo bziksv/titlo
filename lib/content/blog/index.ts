@@ -10,6 +10,7 @@ import { KAK_VYBRAT_REGION_I_USTROYSTVO_DLYA_SYOMA_POZITSIY } from "./articles/k
 import { ANALIZ_RELEVANTNOSTI_STRANITSY_SRAVNENIE_S_TOPOM } from "./articles/analiz-relevantnosti-stranitsy-sravnenie-s-topom";
 import { KAK_PROVERIT_META_TEGI_SAYTA_MASSOVO } from "./articles/kak-proverit-meta-tegi-sayta-massovo";
 import { SEO_DLYA_NACHINAYUSHCHIKH } from "./articles/seo-dlya-nachinayushchikh";
+import { KAK_UDALIT_POISKOVYE_PODSKAZKI } from "./articles/kak-udalit-poiskovye-podskazki";
 
 export type * from "./types";
 
@@ -25,6 +26,7 @@ export const BLOG_ARTICLES: readonly BlogArticle[] = [
   ANALIZ_RELEVANTNOSTI_STRANITSY_SRAVNENIE_S_TOPOM,
   KAK_PROVERIT_META_TEGI_SAYTA_MASSOVO,
   SEO_DLYA_NACHINAYUSHCHIKH,
+  KAK_UDALIT_POISKOVYE_PODSKAZKI,
 ];
 
 /**
