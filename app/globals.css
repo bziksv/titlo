@@ -967,3 +967,14 @@ a {
     stroke-dashoffset: 0;
   }
 }
+
+/* Блог: длинные адреса и фрагменты кода в тексте переносятся на узких экранах.
+   Блоки кода (pre) сохраняют горизонтальную прокрутку. */
+[data-blog-article] :is(p, li, td, th, dd, dt, summary, span, figcaption):not(pre *) {
+  overflow-wrap: anywhere;
+}
+[data-blog-article] pre,
+[data-blog-article] pre code {
+  overflow-wrap: normal;
+  word-break: normal;
+}
