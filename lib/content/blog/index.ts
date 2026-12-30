@@ -9,6 +9,7 @@ import { RUCHNAYA_VS_AVTOMATICHESKAYA_KLASTERIZATSIYA } from "./articles/ruchnay
 import { KAK_VYBRAT_REGION_I_USTROYSTVO_DLYA_SYOMA_POZITSIY } from "./articles/kak-vybrat-region-i-ustroystvo-dlya-syoma-pozitsiy";
 import { ANALIZ_RELEVANTNOSTI_STRANITSY_SRAVNENIE_S_TOPOM } from "./articles/analiz-relevantnosti-stranitsy-sravnenie-s-topom";
 import { KAK_PROVERIT_META_TEGI_SAYTA_MASSOVO } from "./articles/kak-proverit-meta-tegi-sayta-massovo";
+import { SEO_DLYA_NACHINAYUSHCHIKH } from "./articles/seo-dlya-nachinayushchikh";
 
 export type * from "./types";
 
@@ -23,6 +24,7 @@ export const BLOG_ARTICLES: readonly BlogArticle[] = [
   KAK_VYBRAT_REGION_I_USTROYSTVO_DLYA_SYOMA_POZITSIY,
   ANALIZ_RELEVANTNOSTI_STRANITSY_SRAVNENIE_S_TOPOM,
   KAK_PROVERIT_META_TEGI_SAYTA_MASSOVO,
+  SEO_DLYA_NACHINAYUSHCHIKH,
 ];
 
 /**
