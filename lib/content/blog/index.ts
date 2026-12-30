@@ -11,6 +11,7 @@ import { ANALIZ_RELEVANTNOSTI_STRANITSY_SRAVNENIE_S_TOPOM } from "./articles/ana
 import { KAK_PROVERIT_META_TEGI_SAYTA_MASSOVO } from "./articles/kak-proverit-meta-tegi-sayta-massovo";
 import { SEO_DLYA_NACHINAYUSHCHIKH } from "./articles/seo-dlya-nachinayushchikh";
 import { KAK_UDALIT_POISKOVYE_PODSKAZKI } from "./articles/kak-udalit-poiskovye-podskazki";
+import { ROBOTS_TXT_DLYA_WORDPRESS_I_TILDY } from "./articles/robots-txt-dlya-wordpress-i-tildy";
 
 export type * from "./types";
 
@@ -27,6 +28,7 @@ export const BLOG_ARTICLES: readonly BlogArticle[] = [
   KAK_PROVERIT_META_TEGI_SAYTA_MASSOVO,
   SEO_DLYA_NACHINAYUSHCHIKH,
   KAK_UDALIT_POISKOVYE_PODSKAZKI,
+  ROBOTS_TXT_DLYA_WORDPRESS_I_TILDY,
 ];
 
 /**
