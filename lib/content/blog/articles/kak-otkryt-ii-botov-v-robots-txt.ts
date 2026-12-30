@@ -289,7 +289,7 @@ export const KAK_OTKRYT_II_BOTOV_V_ROBOTS_TXT: BlogArticle = {
         },
         {
           "type": "p",
-          "text": "Блокировка Googlebot закрывает обход для Поиска Google. Для видимости сайта в ответах нейросетей это не замена отдельным правилам OAI-SearchBot или PerplexityBot: у каждого владельца свои имена. Параметры адреса, например метки, robots.txt сам по себе не очищает."
+          "text": "Блокировка Googlebot закрывает обход для Поиска Google. На OAI-SearchBot, PerplexityBot и роботов других компаний она не действует: для них нужны правила с их именами."
         },
         {
           "type": "p",
