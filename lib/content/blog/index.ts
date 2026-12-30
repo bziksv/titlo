@@ -6,6 +6,7 @@ import type { BlogArticle } from "./types";
 import { KAK_SOBRAT_SEMANTICHESKOE_YADRO } from "./articles/kak-sobrat-semanticheskoe-yadro";
 import { SOFT_HARD_MIDDLE_KLASTERIZATSIYA } from "./articles/soft-hard-middle-klasterizatsiya";
 import { RUCHNAYA_VS_AVTOMATICHESKAYA_KLASTERIZATSIYA } from "./articles/ruchnaya-vs-avtomaticheskaya-klasterizatsiya";
+import { KAK_VYBRAT_REGION_I_USTROYSTVO_DLYA_SYOMA_POZITSIY } from "./articles/kak-vybrat-region-i-ustroystvo-dlya-syoma-pozitsiy";
 
 export type * from "./types";
 
@@ -17,6 +18,7 @@ export const BLOG_ARTICLES: readonly BlogArticle[] = [
   KAK_SOBRAT_SEMANTICHESKOE_YADRO,
   SOFT_HARD_MIDDLE_KLASTERIZATSIYA,
   RUCHNAYA_VS_AVTOMATICHESKAYA_KLASTERIZATSIYA,
+  KAK_VYBRAT_REGION_I_USTROYSTVO_DLYA_SYOMA_POZITSIY,
 ];
 
 /**
