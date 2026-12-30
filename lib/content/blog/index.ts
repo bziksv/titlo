@@ -13,6 +13,7 @@ import { SEO_DLYA_NACHINAYUSHCHIKH } from "./articles/seo-dlya-nachinayushchikh"
 import { KAK_UDALIT_POISKOVYE_PODSKAZKI } from "./articles/kak-udalit-poiskovye-podskazki";
 import { ROBOTS_TXT_DLYA_WORDPRESS_I_TILDY } from "./articles/robots-txt-dlya-wordpress-i-tildy";
 import { KAK_OTKRYT_II_BOTOV_V_ROBOTS_TXT } from "./articles/kak-otkryt-ii-botov-v-robots-txt";
+import { WORDSTAT_API } from "./articles/wordstat-api";
 
 export type * from "./types";
 
@@ -31,6 +32,7 @@ export const BLOG_ARTICLES: readonly BlogArticle[] = [
   KAK_UDALIT_POISKOVYE_PODSKAZKI,
   ROBOTS_TXT_DLYA_WORDPRESS_I_TILDY,
   KAK_OTKRYT_II_BOTOV_V_ROBOTS_TXT,
+  WORDSTAT_API,
 ];
 
 /**

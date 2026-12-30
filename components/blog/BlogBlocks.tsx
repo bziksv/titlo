@@ -11,7 +11,7 @@ import type { BlogBlock } from "@/lib/content/blog";
 export function BlogBlocks({ blocks }: { blocks: readonly BlogBlock[] }) {
   const groups: (GlossaryBlock[] | BlogBlock)[] = [];
   for (const b of blocks) {
-    if (b.type === "ol" || b.type === "example") {
+    if (b.type === "ol" || b.type === "example" || b.type === "code") {
       groups.push(b);
       continue;
     }
@@ -69,6 +69,20 @@ export function BlogBlocks({ blocks }: { blocks: readonly BlogBlock[] }) {
                 </ul>
               ) : null}
             </div>
+          );
+        }
+        if (g.type === "code") {
+          return (
+            <figure key={i} className="max-w-full overflow-hidden rounded-xl border border-slate-200 bg-slate-900">
+              {g.caption ? (
+                <figcaption className="border-b border-slate-700 px-4 py-2 text-xs font-semibold text-slate-300">
+                  {g.caption}
+                </figcaption>
+              ) : null}
+              <pre className="overflow-x-auto px-4 py-3 text-[13px] leading-relaxed text-slate-100 md:text-sm" tabIndex={0}>
+                <code className="font-mono">{g.code}</code>
+              </pre>
+            </figure>
           );
         }
         return null;

@@ -32,7 +32,9 @@ export type BlogBlock =
       textOnly?: boolean;
       /** Узкая таблица (2 колонки): без min-width, на мобильном помещается без прокрутки. */
       compact?: boolean;
-    };
+    }
+  /** блок кода: моноширинный текст с горизонтальной прокруткой; code выводится как есть, без инлайн-разметки */
+  | { type: "code"; caption?: string; language?: string; code: string };
 
 export type BlogSubsection = { title: string; blocks: BlogBlock[] };
 
