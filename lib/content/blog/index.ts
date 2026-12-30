@@ -19,6 +19,7 @@ import { API_YANDEKS_METRIKI } from "./articles/api-yandeks-metriki";
 import { IP_ADRES_SAYTA_PO_DOMENU } from "./articles/ip-adres-sayta-po-domenu";
 import { KAK_PODKLYUCHIT_CDN_K_SAYTU } from "./articles/kak-podklyuchit-cdn-k-saytu";
 import { TOVARNYY_FID_YANDEKS } from "./articles/tovarnyy-fid-yandeks";
+import { KIRILLICHESKIY_DOMEN_V_PUNYCODE } from "./articles/kirillicheskiy-domen-v-punycode";
 
 export type * from "./types";
 
@@ -43,6 +44,7 @@ export const BLOG_ARTICLES: readonly BlogArticle[] = [
   IP_ADRES_SAYTA_PO_DOMENU,
   KAK_PODKLYUCHIT_CDN_K_SAYTU,
   TOVARNYY_FID_YANDEKS,
+  KIRILLICHESKIY_DOMEN_V_PUNYCODE,
 ];
 
 /**
