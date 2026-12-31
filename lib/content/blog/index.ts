@@ -22,6 +22,7 @@ import { TOVARNYY_FID_YANDEKS } from "./articles/tovarnyy-fid-yandeks";
 import { KIRILLICHESKIY_DOMEN_V_PUNYCODE } from "./articles/kirillicheskiy-domen-v-punycode";
 import { POCHTA_NA_KIRILLICHESKOM_DOMENE } from "./articles/pochta-na-kirillicheskom-domene";
 import { STATISTIKA_SKANIROVANIYA_GOOGLE_SEARCH_CONSOLE } from "./articles/statistika-skanirovaniya-google-search-console";
+import { VEB_ARHIV_WAYBACK_MACHINE } from "./articles/veb-arhiv-wayback-machine";
 
 export type * from "./types";
 
@@ -49,6 +50,7 @@ export const BLOG_ARTICLES: readonly BlogArticle[] = [
   KIRILLICHESKIY_DOMEN_V_PUNYCODE,
   POCHTA_NA_KIRILLICHESKOM_DOMENE,
   STATISTIKA_SKANIROVANIYA_GOOGLE_SEARCH_CONSOLE,
+  VEB_ARHIV_WAYBACK_MACHINE,
 ];
 
 /**
