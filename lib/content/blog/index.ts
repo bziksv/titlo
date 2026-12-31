@@ -23,6 +23,7 @@ import { KIRILLICHESKIY_DOMEN_V_PUNYCODE } from "./articles/kirillicheskiy-domen
 import { POCHTA_NA_KIRILLICHESKOM_DOMENE } from "./articles/pochta-na-kirillicheskom-domene";
 import { STATISTIKA_SKANIROVANIYA_GOOGLE_SEARCH_CONSOLE } from "./articles/statistika-skanirovaniya-google-search-console";
 import { VEB_ARHIV_WAYBACK_MACHINE } from "./articles/veb-arhiv-wayback-machine";
+import { BM25_V_PYTHON_QDRANT_I_RAG } from "./articles/bm25-v-python-qdrant-i-rag";
 
 export type * from "./types";
 
@@ -51,6 +52,7 @@ export const BLOG_ARTICLES: readonly BlogArticle[] = [
   POCHTA_NA_KIRILLICHESKOM_DOMENE,
   STATISTIKA_SKANIROVANIYA_GOOGLE_SEARCH_CONSOLE,
   VEB_ARHIV_WAYBACK_MACHINE,
+  BM25_V_PYTHON_QDRANT_I_RAG,
 ];
 
 /**
